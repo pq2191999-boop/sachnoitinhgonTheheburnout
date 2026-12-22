@@ -1,0 +1,5016 @@
+1
+00:00:00,150 --> 00:00:06,860
+Chào mừng bạn đến với phiên bản sách
+nói tinh gọn của Thế hệ Burnout:
+
+2
+00:00:06,860 --> 00:00:11,200
+Vì sao chúng ta kiệt sức? của Hà Tư Viễn.
+
+3
+00:00:11,200 --> 00:00:16,220
+Có bao giờ bạn đã ngủ bù hay đi du
+lịch nhưng vẫn mệt mỏi dai dẳng?
+
+4
+00:00:16,220 --> 00:00:19,820
+Ngày thường, sự rã rời ấy dễ
+giấu sau màn hình máy tính,
+
+5
+00:00:19,820 --> 00:00:24,840
+nhưng giữa dịp lễ Tết rộn ràng, sự trống
+rỗng bên trong lại hiện lên trần trụi,
+
+6
+00:00:24,840 --> 00:00:27,780
+khiến ta hoang mang như chưa đánh đã thua.
+
+7
+00:00:27,780 --> 00:00:31,540
+Thế hệ Burnout: Vì sao chúng
+ta kiệt sức? cho chúng ta biết
+
+8
+00:00:31,540 --> 00:00:34,440
+rằng kiệt sức kéo dài
+không phải do bạn yếu đuối,
+
+9
+00:00:34,440 --> 00:00:38,860
+mà đến từ thời đại đầy bất định
+và sự dị dạng của truyền thông số.
+
+10
+00:00:38,860 --> 00:00:43,580
+Cuốn sách giúp bạn học cách sống khỏe từ
+gốc rễ trước khi chạy theo trí tuệ nhân tạo
+
+11
+00:00:43,580 --> 00:00:47,860
+hay làm giàu, hình thành khả năng miễn
+nhiễm trước những diễn ngôn tiêu cực
+
+12
+00:00:47,860 --> 00:00:50,300
+và tái tạo năng lượng bền vững.
+
+13
+00:00:50,300 --> 00:00:55,200
+Hy vọng hành trình lắng nghe sắp tới sẽ giúp
+bạn tìm lại ngọn lửa sống cho riêng mình.
+
+14
+00:00:55,200 --> 00:00:57,960
+Bây giờ, chúng ta hãy cùng bắt đầu.
+
+15
+00:00:58,390 --> 00:01:03,775
+Áp lực vô hình xoay vần từng
+ngày như những cơn sóng ngầm,
+
+16
+00:01:03,775 --> 00:01:08,175
+biến sự mệt mỏi thành điều
+quen thuộc đến mức báo động.
+
+17
+00:01:08,175 --> 00:01:10,240
+Trong Phần một: Cuồn cuộn,
+
+18
+00:01:10,240 --> 00:01:13,770
+bạn sẽ nhìn thấy bức tranh
+toàn cảnh về hội chứng kiệt sức
+
+19
+00:01:13,770 --> 00:01:17,830
+và lý do nó dễ dàng bủa vây những
+người trẻ tưởng chừng mạnh mẽ nhất.
+
+20
+00:01:17,830 --> 00:01:21,730
+Để bắt đầu hành trình giải mã ấy,
+mời bạn bước vào Chương 1:
+
+21
+00:01:21,730 --> 00:01:25,985
+Burnout là gì và vì sao
+ai cũng nói về burnout?
+
+22
+00:01:25,985 --> 00:01:29,290
+Burnout không phải là một từ khóa xa lạ.
+
+23
+00:01:29,680 --> 00:01:33,970
+Từ những câu chuyện bên ly cà phê đến
+các bài đăng trải lòng trên mạng xã hội,
+
+24
+00:01:34,330 --> 00:01:36,550
+cụm từ này xuất hiện ngày một dày đặc,
+
+25
+00:01:36,550 --> 00:01:40,660
+gắn liền với những tiêu đề quen thuộc
+về hội chứng kiệt sức của người trẻ.
+
+26
+00:01:40,660 --> 00:01:44,451
+Sự phổ biến ấy là một tín
+hiệu báo động thực sự.
+
+27
+00:01:44,451 --> 00:01:47,340
+Theo khảo sát của Microsoft,
+
+28
+00:01:47,340 --> 00:01:51,580
+gần một nửa nhân sự và hơn một nửa số
+nhà quản lý cho biết họ đang bị kiệt sức.
+
+29
+00:01:51,580 --> 00:01:56,160
+Trên TikTok, thẻ từ khóa về
+burnout thu hút hàng tỷ lượt xem,
+
+30
+00:01:56,580 --> 00:02:00,120
+còn tần suất tìm kiếm trên Google cũng
+tăng vọt trong năm năm trở lại đây,
+
+31
+00:02:00,120 --> 00:02:04,460
+biến burnout thành một “đại dịch ngầm”
+song hành cùng áp lực xã hội hiện đại.
+
+32
+00:02:04,460 --> 00:02:09,785
+Thực chất, burnout đã được nghiên cứu hơn nửa
+thế kỷ, bắt nguồn từ quan sát của nhà tâm lý
+
+33
+00:02:09,785 --> 00:02:16,005
+học Herbert Freudenberger vào năm 1974
+tại các phòng khám miễn phí ở New York.
+
+34
+00:02:16,005 --> 00:02:20,180
+Ông nhận thấy những tình nguyện
+viên trẻ đầy nhiệt huyết dần sụp đổ,
+
+35
+00:02:20,180 --> 00:02:22,023
+mang vẻ mệt mỏi và thất bại.
+
+36
+00:02:22,023 --> 00:02:25,870
+Ông mượn cụm từ “burn out” để chỉ
+trạng thái cạn kiệt năng lượng
+
+37
+00:02:25,870 --> 00:02:29,818
+và động lực do duy trì cường độ
+cho đi quá cao trong thời gian dài.
+
+38
+00:02:29,818 --> 00:02:32,910
+Đến năm 1976,
+
+39
+00:02:32,910 --> 00:02:38,650
+nhà tâm lý học xã hội Christina Maslach đã
+cụ thể hóa hội chứng này qua ba thành tố.
+
+40
+00:02:39,110 --> 00:02:41,500
+Thứ nhất là sự kiệt sức về cảm xúc:
+
+41
+00:02:42,130 --> 00:02:44,170
+bạn từng đi làm với ngọn lửa hừng hực,
+
+42
+00:02:44,170 --> 00:02:48,740
+nhưng sau thời gian dài cống hiến,
+mỗi sáng thức dậy bạn chỉ nằm nhìn trần nhà,
+
+43
+00:02:48,740 --> 00:02:52,170
+trống rỗng và tự hỏi vì
+sao mình phải đi làm.
+
+44
+00:02:52,170 --> 00:02:57,030
+Thứ hai là thái độ hoài nghi, xa cách
+- hay còn gọi là sự phi nhân cách hóa,
+
+45
+00:02:57,030 --> 00:03:02,300
+khiến bạn trở nên vô cảm, dễ cáu gắt và
+tách rời khỏi công việc lẫn mọi người.
+
+46
+00:03:02,760 --> 00:03:06,170
+Thứ ba là sự suy giảm cảm
+giác hiệu quả cá nhân:
+
+47
+00:03:06,610 --> 00:03:09,140
+dù vẫn hoàn thành tốt công
+việc và được khen ngợi,
+
+48
+00:03:09,140 --> 00:03:13,030
+bên trong bạn lại phủ nhận chính
+mình và thấy mọi nỗ lực đều vô nghĩa.
+
+49
+00:03:13,450 --> 00:03:18,385
+Năm 2019, Tổ chức Y tế Thế giới cũng
+chính thức xác nhận burnout là hệ quả
+
+50
+00:03:18,385 --> 00:03:21,270
+của căng thẳng mãn tính
+kéo dài và tích lũy,
+
+51
+00:03:21,270 --> 00:03:22,988
+không phải một cú vấp ngã nhất thời.
+
+52
+00:03:22,988 --> 00:03:27,530
+Nhiều người lầm tưởng kiệt sức chỉ đơn
+giản là cơn buồn ngủ sau một tuần tăng ca.
+
+53
+00:03:27,530 --> 00:03:33,610
+Thực chất, burnout là một tảng băng chìm tấn
+công đồng thời thể chất, cảm xúc và hành vi.
+
+54
+00:03:33,610 --> 00:03:34,220
+Về thể chất,
+
+55
+00:03:34,220 --> 00:03:39,470
+bạn có thể ngủ mười tiếng mỗi ngày nhưng
+thức dậy vẫn nặng nề như đeo chì vào chân,
+
+56
+00:03:39,470 --> 00:03:43,030
+kèm theo đau đầu dai dẳng,
+rối loạn ăn uống và suy giảm miễn dịch.
+
+57
+00:03:43,030 --> 00:03:47,780
+Về tâm lý, hiện tượng “sương mù não”
+khiến bạn ngồi hàng giờ trước màn hình
+
+58
+00:03:47,780 --> 00:03:49,370
+mà không giải quyết nổi việc gì,
+
+59
+00:03:49,860 --> 00:03:53,590
+trái tim tự ngắt cầu dao cảm xúc,
+rơi vào trạng thái tê liệt,
+
+60
+00:03:53,590 --> 00:03:55,400
+không buồn cũng chẳng vui.
+
+61
+00:03:55,400 --> 00:03:58,370
+Về hành vi, người bị kiệt sức dễ thu mình,
+
+62
+00:03:58,370 --> 00:04:01,265
+cáu gắt vô cớ và mắc hội
+chứng “trả thù bằng giấc ngủ”
+
+63
+00:04:01,265 --> 00:04:05,290
+- thức khuya lướt điện thoại chỉ để
+níu kéo cảm giác ngày mai đến chậm hơn.
+
+64
+00:04:05,760 --> 00:04:08,070
+Đáng sợ nhất là “burnout chức năng cao”.
+
+65
+00:04:08,670 --> 00:04:11,090
+Hãy hình dung một chiếc
+điện thoại bị chai pin:
+
+66
+00:04:11,090 --> 00:04:13,760
+màn hình vẫn sáng, ứng dụng vẫn chạy mượt,
+
+67
+00:04:13,760 --> 00:04:15,990
+nhưng rút sạc ra là
+sập nguồn ngay lập tức.
+
+68
+00:04:15,990 --> 00:04:20,060
+Người mắc burnout chức năng
+cao vẫn đi làm đúng giờ,
+
+69
+00:04:20,060 --> 00:04:23,490
+là ngôi sao gánh đội,
+cười nói rạng rỡ trên mạng xã hội,
+
+70
+00:04:23,490 --> 00:04:27,090
+nhưng bên trong lại rỗng tuếch và
+vận hành như một cỗ máy vô hồn.
+
+71
+00:04:27,090 --> 00:04:32,448
+Lớp mặt nạ hoàn hảo ấy đánh lừa cả chính bạn,
+tước đi cơ hội được giúp đỡ kịp thời.
+
+72
+00:04:32,448 --> 00:04:35,220
+Nghiên cứu cho thấy những người cầu toàn,
+
+73
+00:04:35,220 --> 00:04:39,840
+có động lực nội tại mạnh và tiêu chuẩn
+cao lại có nguy cơ burnout cao nhất,
+
+74
+00:04:40,280 --> 00:04:44,120
+bởi họ khó dừng lại và luôn tự trách
+mình mỗi khi mọi thứ chệch hướng.
+
+75
+00:04:44,120 --> 00:04:47,170
+Theo mô hình của Đại học Bang Winona,
+
+76
+00:04:47,170 --> 00:04:49,333
+quá trình kiệt sức thường âm
+thầm đi qua năm giai đoạn.
+
+77
+00:04:49,333 --> 00:04:51,890
+Giai đoạn một là Tuần trăng mật:
+
+78
+00:04:51,890 --> 00:04:54,440
+khi mới đi làm hoặc mới vào đại học,
+
+79
+00:04:54,440 --> 00:04:59,600
+bạn tràn đầy nhiệt huyết, ôm đồm nhiều việc
+và coi sự mệt mỏi là đầu tư cho tương lai,
+
+80
+00:04:59,600 --> 00:05:03,080
+mà quên rằng năng lượng
+cơ thể cũng có hạn.
+
+81
+00:05:03,080 --> 00:05:05,020
+Giai đoạn hai là Khởi phát căng thẳng:
+
+82
+00:05:05,020 --> 00:05:10,590
+bạn bắt đầu hay quên, khó tập trung,
+về nhà nhưng đầu óc vẫn quay cuồng vì công việc,
+
+83
+00:05:10,590 --> 00:05:14,110
+nhưng lại tự trấn an rằng
+“cố thêm chút nữa sẽ ổn”,
+
+84
+00:05:14,110 --> 00:05:16,190
+vô tình bỏ lỡ thời điểm vàng để dừng lại.
+
+85
+00:05:16,670 --> 00:05:20,690
+Giai đoạn ba là Căng thẳng mãn tính:
+rối loạn giấc ngủ trầm trọng,
+
+86
+00:05:20,690 --> 00:05:23,020
+cảm xúc thất thường hoặc tê liệt,
+
+87
+00:05:23,020 --> 00:05:26,190
+bạn liên tục hoài nghi năng
+lực bản thân và thu mình lại.
+
+88
+00:05:26,190 --> 00:05:29,210
+Giai đoạn bốn là Kiệt
+sức thể chất và cảm xúc:
+
+89
+00:05:29,210 --> 00:05:32,490
+cơ thể lên tiếng bằng những
+cơn đau vai gáy, đau đầu,
+
+90
+00:05:32,490 --> 00:05:35,040
+hiệu suất giảm sút khiến bạn mắc sai lầm,
+
+91
+00:05:35,040 --> 00:05:39,520
+tự trách mình và rơi vào bế tắc “muốn bỏ
+cuộc nhưng không còn sức để thay đổi”.
+
+92
+00:05:40,310 --> 00:05:42,570
+Giai đoạn năm là Kiệt sức quen thuộc:
+
+93
+00:05:42,570 --> 00:05:46,015
+như lời một giáo viên từng chia
+sẻ rằng sau mười năm nhiệt huyết,
+
+94
+00:05:46,015 --> 00:05:49,390
+mười năm gần đây cô chỉ
+đi dạy để kiếm sống,
+
+95
+00:05:49,390 --> 00:05:51,040
+không còn niềm vui hay ý nghĩa.
+
+96
+00:05:51,040 --> 00:05:55,730
+Lúc này, bạn chấp nhận sự mệt mỏi như một
+lẽ đương nhiên của người trưởng thành.
+
+97
+00:05:55,730 --> 00:05:59,730
+Xã hội thường ca ngợi sự hy sinh
+và gọi tên “quá tải” là “cố gắng”,
+
+98
+00:05:59,730 --> 00:06:03,810
+khiến nhiều người chỉ nhận ra mình
+kiệt sức khi đã ở giai đoạn cuối.
+
+99
+00:06:03,810 --> 00:06:06,250
+Kiệt sức không phải căn
+bệnh riêng của Gen Z,
+
+100
+00:06:06,250 --> 00:06:09,350
+mà có thể đến ở tuổi hai mươi
+vì khủng hoảng định hướng,
+
+101
+00:06:09,350 --> 00:06:15,030
+tuổi ba mươi vì chồng chéo vai trò và ở
+tuổi trung niên vì sự cạn kiệt ý nghĩa.
+
+102
+00:06:15,030 --> 00:06:19,300
+Tuy nhiên, việc hiểu về burnout
+ngay hôm nay là vô cùng cấp thiết
+
+103
+00:06:19,300 --> 00:06:22,920
+để giữ vững sự tỉnh táo trước “thế
+giới song song” của kỹ thuật số.
+
+104
+00:06:23,450 --> 00:06:29,680
+Nếu thế giới thực có ngày để làm và đêm để nghỉ,
+thì thế giới ảo là thành phố không ngủ,
+
+105
+00:06:29,680 --> 00:06:33,530
+vận hành bằng thuật toán,
+dopamine và nỗi sợ bị bỏ lỡ.
+
+106
+00:06:33,530 --> 00:06:35,460
+Nếu thiếu tỉnh táo,
+
+107
+00:06:35,460 --> 00:06:40,200
+bạn sẽ cuốn vào cuộc đua bất tận giữa
+thể chất hữu hạn và dữ liệu vô hạn,
+
+108
+00:06:40,600 --> 00:06:43,950
+để thời gian và sức khỏe
+lặng lẽ trôi qua kẽ tay.
+
+109
+00:06:43,950 --> 00:06:50,090
+Một khảo sát toàn cầu cho thấy 83% nhân
+viên Gen Z đang trải qua cảm giác kiệt sức.
+
+110
+00:06:50,090 --> 00:06:54,030
+Xã hội học gọi đây là “thế hệ
+sinh ra trong thời đại kiệt sức”
+
+111
+00:06:54,030 --> 00:06:55,870
+không phải vì các bạn yếu đuối,
+
+112
+00:06:55,870 --> 00:07:00,160
+mà vì các bạn là thế hệ đầu tiên phải
+học cách điều chỉnh cơ thể sinh học
+
+113
+00:07:00,160 --> 00:07:02,175
+cho khớp với tốc độ của máy móc.
+
+114
+00:07:02,175 --> 00:07:06,940
+Hiểu burnout chính là bước đầu tiên để
+bạn xây dựng chiến lược đi đường dài:
+
+115
+00:07:06,940 --> 00:07:09,500
+phân biệt đâu là nỗ lực lành mạnh,
+
+116
+00:07:09,500 --> 00:07:14,767
+và đâu là sự cố chấp đang bào
+mòn nhựa sống của chính mình.
+
+117
+00:07:14,767 --> 00:07:21,940
+Vậy burnout thực sự là gì, và tại sao
+chúng ta vẫn còn nhiều hiểu lầm về nó?
+
+118
+00:07:21,940 --> 00:07:24,980
+Đó cũng là vấn đề sẽ được
+làm rõ trong chương hai,
+
+119
+00:07:24,980 --> 00:07:27,600
+“Bạn có thật sự hiểu về burnout không?”.
+
+120
+00:07:27,600 --> 00:07:32,310
+Burnout, một khái niệm khoa học có
+lịch sử nghiên cứu suốt năm mươi năm
+
+121
+00:07:32,310 --> 00:07:37,055
+với hàng chục nghìn báo cáo học thuật,
+đang gặp nhiều định kiến và hiểu lầm.
+
+122
+00:07:37,055 --> 00:07:41,150
+Từ những câu chuyện bên ly trà đá,
+lời than thở của sinh viên,
+
+123
+00:07:41,150 --> 00:07:44,050
+nhân viên văn phòng đến các
+hội thảo quản trị nhân sự,
+
+124
+00:07:44,410 --> 00:07:47,095
+burnout đã trở thành
+một từ khóa thông dụng.
+
+125
+00:07:47,095 --> 00:07:50,355
+Nhưng tại sao một thuật ngữ
+được nghiên cứu kỹ lưỡng
+
+126
+00:07:50,355 --> 00:07:52,990
+đến vậy lại có nhiều
+cách hiểu chưa thấu đáo?
+
+127
+00:07:52,990 --> 00:07:56,290
+Câu trả lời nằm ở kênh
+dẫn truyền thông tin.
+
+128
+00:07:56,290 --> 00:08:00,770
+Sự thật về burnout đã không đến
+với chúng ta một cách nguyên vẹn.
+
+129
+00:08:00,770 --> 00:08:05,230
+Nó bị biến đổi qua những bộ lọc của
+truyền thông và tâm lý tiếp nhận.
+
+130
+00:08:05,230 --> 00:08:11,478
+Năm 2019, Tổ chức Y tế Thế giới đưa burnout
+vào Bảng phân loại quốc tế về bệnh tật,
+
+131
+00:08:11,478 --> 00:08:17,110
+phiên bản mười một, với tư cách một hiện
+tượng nghề nghiệp, không phải một bệnh.
+
+132
+00:08:17,110 --> 00:08:22,982
+Việc phân biệt burnout với trầm cảm hay lo âu
+có ý nghĩa đối với quản lý y tế và bảo hiểm.
+
+133
+00:08:22,982 --> 00:08:28,040
+Tuy nhiên, vấn đề nảy sinh khi định nghĩa
+chuyên môn ấy bước vào truyền thông đại chúng.
+
+134
+00:08:28,040 --> 00:08:30,910
+Khoa học về burnout vốn phức tạp,
+
+135
+00:08:30,910 --> 00:08:35,410
+đòi hỏi nghiên cứu các yếu tố cá nhân
+như tính cách, khả năng chịu áp lực;
+
+136
+00:08:35,410 --> 00:08:40,110
+tổ chức như văn hóa công ty,
+khối lượng công việc, hỗ trợ từ lãnh đạo;
+
+137
+00:08:40,110 --> 00:08:44,540
+và xã hội như chuẩn mực văn hóa,
+mạng lưới quan hệ, áp lực cộng đồng.
+
+138
+00:08:44,540 --> 00:08:47,400
+Nhưng trong guồng quay
+tin tức nhanh chóng,
+
+139
+00:08:47,400 --> 00:08:51,970
+những cách diễn giải dễ viết, dễ đọc
+và dễ gây đồng cảm thường được ưu tiên.
+
+140
+00:08:51,970 --> 00:08:56,730
+Một ví dụ điển hình là cách truyền
+thông khai thác yếu tố thế hệ
+
+141
+00:08:56,730 --> 00:09:00,050
+để tăng tương tác cho những câu
+chuyện về sức khỏe tinh thần.
+
+142
+00:09:00,560 --> 00:09:04,580
+Việc gắn burnout với Gen Z tạo
+ra những cuộc thảo luận sôi nổi.
+
+143
+00:09:04,580 --> 00:09:07,940
+Những tiêu đề đặt câu
+hỏi về khả năng chịu đựng
+
+144
+00:09:07,940 --> 00:09:11,330
+của người trẻ thu hút
+sự chú ý từ cả hai phía.
+
+145
+00:09:11,330 --> 00:09:15,080
+Gen Z bấm vào vì tìm thấy
+câu chuyện của bản thân,
+
+146
+00:09:15,080 --> 00:09:19,477
+trong khi thế hệ trước bấm vào để tìm hiểu
+hiện tượng này dưới lăng kính so sánh.
+
+147
+00:09:19,477 --> 00:09:24,270
+Trong quá trình ấy, burnout vốn rình
+rập mọi lứa tuổi, mọi ngành nghề,
+
+148
+00:09:24,700 --> 00:09:27,950
+lại bị thu hẹp thành vấn đề
+đặc thù của riêng một thế hệ.
+
+149
+00:09:27,950 --> 00:09:33,380
+Nhưng vì sao chúng ta dễ dàng tiếp nhận
+những khuôn mẫu ấy mà ít khi phản biện?
+
+150
+00:09:33,380 --> 00:09:36,130
+Bởi con người vốn không
+thoải mái với sự mơ hồ.
+
+151
+00:09:36,130 --> 00:09:40,330
+Khi đối diện với sự mệt mỏi, não bộ
+khao khát một câu trả lời rõ ràng.
+
+152
+00:09:40,330 --> 00:09:44,880
+Những thông tin cho rằng burnout bắt
+nguồn từ công việc hay đặc điểm thế hệ
+
+153
+00:09:44,880 --> 00:09:49,050
+lập tức cung cấp cho ta một nguyên nhân
+cụ thể để lý giải khó khăn của mình.
+
+154
+00:09:49,050 --> 00:09:52,760
+Những cách giải thích ấy còn
+tạo ra niềm tin về giải pháp.
+
+155
+00:09:53,160 --> 00:09:56,950
+Khi burnout bị khoanh vùng trong
+công việc hoặc chỉ xuất hiện ở Gen Z,
+
+156
+00:09:56,950 --> 00:10:01,640
+chúng ta dễ có ảo giác rằng
+giải pháp đã nằm trong tầm tay,
+
+157
+00:10:01,640 --> 00:10:04,025
+hoặc vấn đề ấy chẳng liên quan đến mình.
+
+158
+00:10:04,025 --> 00:10:08,380
+Sự đơn giản hóa nguyên nhân dẫn đến sự
+đơn giản hóa trong tư duy giải pháp,
+
+159
+00:10:08,890 --> 00:10:11,230
+mang lại cảm giác kiểm
+soát được tình hình.
+
+160
+00:10:11,230 --> 00:10:14,080
+Burnout đã đi qua một hành trình dài.
+
+161
+00:10:14,490 --> 00:10:17,150
+Từ một khái niệm khoa học
+được nghiên cứu nghiêm túc,
+
+162
+00:10:17,150 --> 00:10:20,240
+nó được WHO định nghĩa
+cho mục đích chuyên môn,
+
+163
+00:10:20,240 --> 00:10:23,800
+rồi được truyền thông đơn giản hóa
+để phù hợp với thị hiếu đại chúng.
+
+164
+00:10:23,800 --> 00:10:29,350
+Kết quả là chúng ta đang sở hữu một tấm bản
+đồ chưa hoàn chỉnh để đi tìm sự chữa lành,
+
+165
+00:10:29,350 --> 00:10:33,123
+cố gắng giải quyết một vấn đề mang tính
+hệ thống bằng những giải pháp đơn lẻ.
+
+166
+00:10:33,123 --> 00:10:36,180
+Việc đầu tiên cần làm không
+phải là chạy nhanh hơn,
+
+167
+00:10:36,180 --> 00:10:39,980
+mà là nhìn nhận những lăng kính
+sai lệch đang che phủ tầm nhìn.
+
+168
+00:10:39,980 --> 00:10:42,915
+Có phải chỉ Gen Z mới bị burnout?
+
+169
+00:10:42,915 --> 00:10:46,710
+Những người đang rao giảng về chữa
+lành có thực sự mang lại giải pháp?
+
+170
+00:10:46,710 --> 00:10:51,190
+Thời đại này đang mang đến những nguy cơ
+burnout mới nào, ngoài nguyên nhân công việc?
+
+171
+00:10:51,190 --> 00:10:56,048
+Trả lời được những câu hỏi ấy, hành trình
+thắp lại ngọn lửa nội tâm mới thực sự bắt đầu.
+
+172
+00:10:56,048 --> 00:10:59,460
+Tôi và nhiều người bạn từng
+tốn rất nhiều thời gian,
+
+173
+00:10:59,460 --> 00:11:02,610
+năng lượng để thoát khỏi những
+cạm bẫy của môi trường số.
+
+174
+00:11:02,610 --> 00:11:05,890
+Hy vọng bạn sẽ không đi vào vết xe đổ ấy.
+
+175
+00:11:05,890 --> 00:11:07,990
+Burnout hay những vấn đề liên quan
+
+176
+00:11:07,990 --> 00:11:12,100
+đến sức khỏe tinh thần từng là
+khái niệm xa lạ với thế hệ trước.
+
+177
+00:11:12,100 --> 00:11:15,110
+Không phải vì ông cha ta chưa
+bao giờ mệt mỏi hay kiệt sức,
+
+178
+00:11:15,110 --> 00:11:18,960
+chỉ là thời ấy thiếu ngôn ngữ để
+biểu đạt những gì mình đang trải qua.
+
+179
+00:11:18,960 --> 00:11:21,840
+Theo một hồi ký nghề báo
+đăng trên Báo Xây Dựng,
+
+180
+00:11:21,840 --> 00:11:27,120
+những năm hai nghìn, báo chí phần lớn xoay
+quanh chính trị, kinh tế và phát triển xã hội.
+
+181
+00:11:27,120 --> 00:11:28,930
+Mạng xã hội chưa phát triển,
+
+182
+00:11:28,930 --> 00:11:34,620
+những khái niệm như burnout, stress hay trầm
+cảm ít có cơ hội phổ biến tới công chúng.
+
+183
+00:11:34,620 --> 00:11:37,310
+Giai đoạn ấy cũng thiếu khoảng
+trống để người ta quan sát
+
+184
+00:11:37,310 --> 00:11:39,270
+và vỗ về những tổn thương tâm hồn.
+
+185
+00:11:39,270 --> 00:11:41,770
+Những năm trước một nghìn
+chín trăm tám mươi sáu,
+
+186
+00:11:41,770 --> 00:11:46,560
+khi tem phiếu còn lưu hành, có đủ
+cái ăn, cái mặc đã là điều đáng quý.
+
+187
+00:11:46,560 --> 00:11:51,040
+Người ta ít có điều kiện nghĩ đến sự
+cân bằng giữa công việc và cuộc sống,
+
+188
+00:11:51,040 --> 00:11:53,050
+càng khó tiếp cận trị liệu tâm lý.
+
+189
+00:11:53,050 --> 00:11:55,680
+Chỉ có thể tiếp tục làm nữa, làm mãi.
+
+190
+00:11:55,680 --> 00:11:58,330
+Đi làm là nghĩa vụ, không phải lựa chọn.
+
+191
+00:11:58,330 --> 00:12:00,960
+Kiệt sức, nếu có, cũng đành nuốt vào bụng.
+
+192
+00:12:00,960 --> 00:12:05,065
+Vì thế, để những người từng trải qua
+lịch sử khốn khó ấy thấu hiểu nỗi khổ tâm
+
+193
+00:12:05,065 --> 00:12:10,730
+của lớp trẻ ăn ngon, mặc đẹp, làm việc trong
+văn phòng mát lạnh, quả thực không dễ dàng.
+
+194
+00:12:11,360 --> 00:12:15,848
+Theo nghiên cứu của nhà tâm lý học
+Finkelhor năm hai nghìn không trăm mười hai,
+
+195
+00:12:15,848 --> 00:12:18,840
+sự bất đồng và những diễn ngôn tiêu cực
+
+196
+00:12:18,840 --> 00:12:23,100
+giữa các thế hệ là hiện tượng đã
+lặp lại nhiều lần trong lịch sử.
+
+197
+00:12:23,100 --> 00:12:26,870
+Hãy quay về nước Anh năm một
+nghìn năm trăm chín mươi chín,
+
+198
+00:12:26,870 --> 00:12:28,975
+dưới thời Nữ hoàng Elizabeth đệ nhất.
+
+199
+00:12:28,975 --> 00:12:33,085
+Đó là thời đại của dịch hạch và
+những cuộc chiến tranh tôn giáo,
+
+200
+00:12:33,085 --> 00:12:35,520
+khi tuổi thọ trung bình
+chưa đầy bốn mươi năm.
+
+201
+00:12:35,520 --> 00:12:40,790
+Giữa lằn ranh mong manh của sự sống và cái chết,
+con người sống gấp gáp và cuồng nhiệt.
+
+202
+00:12:40,790 --> 00:12:43,450
+Trong tập thơ “Người hành hương say đắm”,
+
+203
+00:12:43,450 --> 00:12:48,420
+đại văn hào William Shakespeare đã sử dụng
+hình ảnh cháy rụi để diễn tả tình yêu:
+
+204
+00:12:48,420 --> 00:12:53,090
+“Nàng rực cháy với tình yêu,
+như rơm bén mồi lửa.
+
+205
+00:12:53,090 --> 00:12:57,205
+Nàng lụi tàn vì tình yêu,
+hóa tro trong lửa dữ.”
+
+206
+00:12:57,205 --> 00:13:02,660
+Với Shakespeare, cháy rụi là trạng thái
+tình yêu mãnh liệt và đầy lãng mạn,
+
+207
+00:13:02,660 --> 00:13:06,045
+khi con người dâng hiến hết
+tâm can cho người mình say đắm.
+
+208
+00:13:06,045 --> 00:13:09,280
+Hình ảnh ngọn lửa thiêu đốt con
+người từ bên trong đã xuất hiện
+
+209
+00:13:09,280 --> 00:13:11,480
+trong văn học từ hàng trăm năm trước.
+
+210
+00:13:11,480 --> 00:13:16,590
+Vài thế kỷ sau, nhà văn người Anh Graham
+Greene mang đến một góc nhìn khác,
+
+211
+00:13:17,080 --> 00:13:20,840
+lạnh lẽo hơn và gần gũi hơn với
+trạng thái burnout hiện đại.
+
+212
+00:13:20,840 --> 00:13:24,160
+Trong bối cảnh xã hội hậu
+chiến đang công nghiệp hóa,
+
+213
+00:13:24,160 --> 00:13:27,690
+khi con người đặt câu hỏi
+về ý nghĩa của sự tồn tại,
+
+214
+00:13:27,690 --> 00:13:29,965
+tiểu thuyết “A Burnt-Out Case” ra đời.
+
+215
+00:13:29,965 --> 00:13:33,980
+Querry, một kiến trúc sư lừng danh,
+giàu có và được trọng vọng,
+
+216
+00:13:34,330 --> 00:13:38,475
+lại từ bỏ tất cả để đến một trại điều
+trị bệnh phong hẻo lánh ở châu Phi.
+
+217
+00:13:38,475 --> 00:13:42,620
+Tại đây, ông được bác sĩ chẩn
+đoán là một “ca cháy rụi”.
+
+218
+00:13:42,980 --> 00:13:44,910
+Querry không hề kiệt quệ về thể xác.
+
+219
+00:13:45,280 --> 00:13:47,440
+Ông không còn niềm vui khi thiết kế,
+
+220
+00:13:47,440 --> 00:13:51,170
+không hãnh diện trước lời khen,
+cũng chẳng buồn khi bị chỉ trích.
+
+221
+00:13:51,540 --> 00:13:53,690
+Tâm hồn ông như một vùng đất hoang vu,
+
+222
+00:13:53,690 --> 00:13:56,870
+nơi mọi cảm xúc đều tan biến,
+chỉ còn lại sự trơ lì.
+
+223
+00:13:56,870 --> 00:14:02,110
+Graham Greene mượn hình ảnh bệnh
+phong để ẩn dụ cho trạng thái ấy.
+
+224
+00:14:02,640 --> 00:14:04,440
+Khi dây thần kinh bị tổn thương,
+
+225
+00:14:04,440 --> 00:14:07,330
+người bệnh có thể chạm vào lửa
+mà không biết mình đang bị bỏng.
+
+226
+00:14:07,860 --> 00:14:10,480
+Tương tự, khi burnout bào mòn tâm hồn,
+
+227
+00:14:10,480 --> 00:14:14,095
+con người có thể đứng trước những
+thành tựu rực rỡ mà vẫn dửng dưng.
+
+228
+00:14:14,095 --> 00:14:18,030
+Có bao giờ bạn đạt điểm
+mười, được sếp khen,
+
+229
+00:14:18,030 --> 00:14:21,390
+nhận hàng nghìn lượt thích
+nhưng chẳng thấy vui?
+
+230
+00:14:21,390 --> 00:14:26,175
+Hay ngồi giữa một bữa tiệc tưng bừng
+mà vẫn thấy mình như người ngoài cuộc?
+
+231
+00:14:26,175 --> 00:14:28,370
+Đó chính là trạng thái của Querry,
+
+232
+00:14:28,370 --> 00:14:32,220
+gợi nhắc đến sự kiệt sức chức
+năng cao mà chúng ta đã đề cập.
+
+233
+00:14:34,140 --> 00:14:37,530
+Burnout, rõ ràng, không phải
+hội chứng của riêng Gen Z.
+
+234
+00:14:37,900 --> 00:14:39,320
+Xin đừng tiếp tục nhầm lẫn.
+
+235
+00:14:39,320 --> 00:14:45,390
+Từ ngọn lửa tình yêu của thế kỷ mười sáu đến
+sự trống rỗng hiện sinh của thế kỷ hai mươi,
+
+236
+00:14:45,390 --> 00:14:48,530
+lịch sử văn học cho thấy
+cảm giác cháy rụi từ bên
+
+237
+00:14:48,530 --> 00:14:51,290
+trong không phải trải
+nghiệm hoàn toàn mới.
+
+238
+00:14:51,290 --> 00:14:55,970
+Sự kiệt sức không phân biệt thế hệ, không
+phân biệt thời đại công nghệ hay nông nghiệp.
+
+239
+00:14:55,970 --> 00:14:58,255
+Bất cứ khi nào con người dám dấn thân,
+
+240
+00:14:58,255 --> 00:15:01,750
+dám đam mê hoặc đối diện với
+sự vô nghĩa của cuộc đời,
+
+241
+00:15:01,750 --> 00:15:04,630
+họ đều có thể đứng trước nguy cơ kiệt sức.
+
+242
+00:15:04,630 --> 00:15:09,095
+Vậy tại sao nỗi mệt mỏi của người
+trẻ hôm nay lại thường bị hoài nghi?
+
+243
+00:15:09,095 --> 00:15:11,055
+Có một câu chuyện thế này.
+
+244
+00:15:11,055 --> 00:15:15,250
+Thời còn ngồi trên ghế giảng đường
+đại học, tôi thường gọi điện về nhà,
+
+245
+00:15:15,250 --> 00:15:18,550
+thở dài tâm sự với bố mẹ
+về đủ thứ mệt mỏi trên đời,
+
+246
+00:15:18,550 --> 00:15:22,470
+đại ý muốn nói rằng:
+“Áp lực quá, con kiệt sức rồi”.
+
+247
+00:15:22,470 --> 00:15:24,750
+Nhưng câu trả lời nhận lại là:
+
+248
+00:15:25,300 --> 00:15:29,180
+“Chẳng biết sao mấy đứa bây giờ hở
+ra là áp lực, hở ra là xì trét”.
+
+249
+00:15:29,180 --> 00:15:32,550
+Năm đó, tôi từng tủi
+thân đến rơi nước mắt,
+
+250
+00:15:32,550 --> 00:15:34,690
+cho rằng bố mẹ không hiểu mình,
+
+251
+00:15:34,690 --> 00:15:36,420
+không công nhận những nỗ lực của mình.
+
+252
+00:15:37,020 --> 00:15:39,920
+Có lẽ nhiều bạn cũng từng
+trải qua cảm giác ấy.
+
+253
+00:15:39,920 --> 00:15:44,068
+Trên mạng xã hội, tình hình
+cũng không mấy tích cực.
+
+254
+00:15:44,068 --> 00:15:47,270
+Dưới những bài viết về sức
+khỏe tinh thần của người trẻ,
+
+255
+00:15:47,270 --> 00:15:48,960
+ta dễ dàng bắt gặp những bình luận:
+
+256
+00:15:48,960 --> 00:15:50,890
+“Lười chứ burnout gì”.
+
+257
+00:15:50,890 --> 00:15:52,468
+“Lại một bông tuyết nữa”.
+
+258
+00:15:52,468 --> 00:15:55,590
+“Ngày xưa cực trăm lần có ai than đâu”.
+
+259
+00:15:55,590 --> 00:15:58,095
+“Giờ ngồi phòng máy lạnh cũng kêu áp lực”.
+
+260
+00:15:58,095 --> 00:16:01,540
+Đằng sau những lời nhận
+xét ấy là hai định kiến.
+
+261
+00:16:01,540 --> 00:16:06,330
+Thứ nhất, người trẻ quá yếu
+đuối và nhạy cảm trước khó khăn.
+
+262
+00:16:06,820 --> 00:16:11,130
+Thứ hai, họ đang phản ứng thái quá,
+đôi khi mang tâm lý nạn nhân,
+
+263
+00:16:11,130 --> 00:16:13,960
+trong khi thực chất chỉ
+là chưa cố gắng đủ nhiều.
+
+264
+00:16:13,960 --> 00:16:17,590
+Sự khác biệt trong cách nhìn
+nhận burnout giữa các thế hệ
+
+265
+00:16:17,590 --> 00:16:19,750
+không đơn thuần đến từ quan điểm sống,
+
+266
+00:16:19,750 --> 00:16:23,640
+mà còn bắt nguồn từ những trải nghiệm
+và hoàn cảnh lịch sử khác nhau.
+
+267
+00:16:23,640 --> 00:16:25,970
+Những năm trước 1986,
+
+268
+00:16:25,970 --> 00:16:30,730
+khi tem phiếu còn lưu hành, có đủ
+cái ăn, cái mặc đã là điều đáng quý.
+
+269
+00:16:30,730 --> 00:16:35,150
+Trong hoàn cảnh ấy, con người phải
+ưu tiên những nhu cầu thiết yếu.
+
+270
+00:16:35,150 --> 00:16:37,850
+Đi làm là nghĩa vụ để duy trì cuộc sống,
+
+271
+00:16:37,850 --> 00:16:42,070
+không phải một lựa chọn để cân nhắc
+giữa công việc và sự cân bằng cá nhân.
+
+272
+00:16:42,070 --> 00:16:45,830
+Đến những năm 2000,
+khi mạng xã hội chưa phát triển,
+
+273
+00:16:45,830 --> 00:16:47,340
+những khái niệm như burnout,
+
+274
+00:16:47,340 --> 00:16:52,100
+stress hay trầm cảm cũng chưa có
+nhiều cơ hội phổ biến tới công chúng.
+
+275
+00:16:52,100 --> 00:16:57,265
+Bởi vậy, những người từng trải qua thời
+kỳ khó khăn có thể nhìn nhận sự mệt mỏi
+
+276
+00:16:57,265 --> 00:17:01,460
+của người trẻ hôm nay bằng chính
+hệ quy chiếu từ trải nghiệm của họ.
+
+277
+00:17:02,150 --> 00:17:07,320
+Điều mà thế hệ trước cho là bình thường,
+đôi khi lại là áp lực lớn đối với thế hệ sau.
+
+278
+00:17:07,320 --> 00:17:10,600
+Ảnh hưởng của những định hướng
+truyền thông ấy sâu sắc hơn
+
+279
+00:17:10,600 --> 00:17:12,920
+những gì các dòng tiêu đề phản ánh.
+
+280
+00:17:12,920 --> 00:17:16,140
+Chúng không chỉ tạo ra tranh
+luận đúng sai về quan điểm sống,
+
+281
+00:17:16,140 --> 00:17:21,080
+mà còn vô tình gây nên một vết thương
+kép trong tâm lý của chính bạn.
+
+282
+00:17:21,080 --> 00:17:25,480
+Vết thương thứ nhất là sự kiệt sức do
+những áp lực khách quan của thời đại số.
+
+283
+00:17:25,480 --> 00:17:28,560
+Vết thương thứ hai, khó xử lý hơn,
+
+284
+00:17:28,560 --> 00:17:34,540
+là cảm giác không được công nhận về mặt cảm
+xúc từ cộng đồng và đôi khi từ chính gia đình.
+
+285
+00:17:34,540 --> 00:17:40,640
+Hãy hình dung khoảnh khắc bạn quyết định
+mở lòng: “Bố mẹ ơi, con kiệt sức rồi”.
+
+286
+00:17:40,640 --> 00:17:45,560
+Bạn mong chờ một sự lắng nghe, một lời
+xác nhận rằng nỗi mệt mỏi này là có thật.
+
+287
+00:17:46,080 --> 00:17:49,240
+Nhưng thay vào đó,
+câu trả lời nhận lại có thể là:
+
+288
+00:17:49,820 --> 00:17:51,900
+“Lại đọc mấy thứ linh tinh
+trên mạng phải không?”,
+
+289
+00:17:52,360 --> 00:17:54,143
+hay “Mới làm có chút đã kêu ca”.
+
+290
+00:17:54,143 --> 00:17:56,590
+Cảm giác ấy không chỉ là thất vọng.
+
+291
+00:17:57,100 --> 00:18:00,820
+Đó còn là sự hụt hẫng khi tiếng
+nói của bản thân bị xem nhẹ,
+
+292
+00:18:01,260 --> 00:18:06,565
+khi vấn đề sức khỏe tinh thần bị
+quy chụp là sự bắt chước trào lưu.
+
+293
+00:18:06,565 --> 00:18:11,625
+Sự thiếu kết nối khiến bạn lạc lõng
+ngay trong chính ngôi nhà của mình.
+
+294
+00:18:11,625 --> 00:18:16,345
+Gia đình, nơi lẽ ra là điểm tựa
+tinh thần, bỗng trở nên xa cách.
+
+295
+00:18:16,345 --> 00:18:21,845
+Để tránh những lời phán xét hoặc sự lo
+lắng không đúng cách, bạn chọn im lặng,
+
+296
+00:18:21,845 --> 00:18:27,165
+giấu đi sự mệt mỏi và khoác lên mình
+vẻ ngoài “vẫn ổn” mỗi khi trở về nhà.
+
+297
+00:18:27,165 --> 00:18:30,745
+Việc không thể sống thật với cảm xúc
+ở nơi thân thuộc nhất lại trở thành
+
+298
+00:18:30,745 --> 00:18:33,470
+một gánh nặng âm thầm bào
+mòn năng lượng mỗi ngày.
+
+299
+00:18:33,970 --> 00:18:38,070
+Nguy hại hơn, khi sự phủ nhận
+từ bên ngoài lặp lại đủ nhiều,
+
+300
+00:18:38,070 --> 00:18:40,945
+nó bắt đầu len lỏi vào
+suy nghĩ của chính bạn.
+
+301
+00:18:40,945 --> 00:18:45,805
+Từ chỗ nghe người khác nghi ngờ mình,
+bạn dần quay sang nghi ngờ bản thân.
+
+302
+00:18:45,805 --> 00:18:49,325
+“Hay là mình đang làm quá lên thật?”.
+
+303
+00:18:49,325 --> 00:18:51,935
+“Có lẽ mình lười biếng
+và chưa đủ nỗ lực?”.
+
+304
+00:18:51,935 --> 00:18:55,310
+Những câu hỏi ấy cứ lặp
+đi lặp lại trong đầu.
+
+305
+00:18:55,310 --> 00:18:58,065
+Thay vì cho phép bản thân
+nghỉ ngơi để hồi phục,
+
+306
+00:18:58,065 --> 00:19:01,705
+bạn lại cảm thấy tội lỗi vì
+sự mệt mỏi của chính mình.
+
+307
+00:19:01,705 --> 00:19:06,870
+Sự hoài nghi bản thân khiến bạn tiếp tục ép
+mình chạy đua, dù năng lượng đã cạn kiệt.
+
+308
+00:19:06,870 --> 00:19:08,705
+Không chỉ để hoàn thành công việc,
+
+309
+00:19:08,705 --> 00:19:11,185
+mà còn để chứng minh với
+bản thân và mọi người
+
+310
+00:19:11,185 --> 00:19:15,825
+rằng mình không yếu đuối như
+những định kiến kia gán ghép.
+
+311
+00:19:15,825 --> 00:19:19,585
+Bạn kiệt sức, nhưng nỗi mệt
+mỏi không được công nhận.
+
+312
+00:19:19,585 --> 00:19:23,630
+Bạn bắt đầu hoài nghi chính mình,
+rồi lại cố gắng nhiều hơn,
+
+313
+00:19:23,630 --> 00:19:26,612
+để cuối cùng càng trở nên kiệt sức.
+
+314
+00:19:26,612 --> 00:19:30,585
+Những lời phủ nhận từ bên ngoài
+đã trở thành áp lực từ bên trong.
+
+315
+00:19:30,585 --> 00:19:34,340
+Và đó chính là lúc burnout có
+cơ hội tấn công mạnh mẽ nhất.
+
+316
+00:19:34,340 --> 00:19:39,460
+Bạn đã bao giờ tự hỏi… tại sao guồng quay
+công việc lại không bao giờ dừng lại,
+
+317
+00:19:39,460 --> 00:19:43,280
+ngay cả khi bạn đã chạm đến
+giới hạn cuối cùng của sức lực?
+
+318
+00:19:43,280 --> 00:19:46,600
+Chúng ta thường tự trách
+mình vì đã không đủ cố gắng.
+
+319
+00:19:46,600 --> 00:19:49,678
+Nhưng sự thật có thể trần
+trụi hơn thế rất nhiều.
+
+320
+00:19:49,678 --> 00:19:54,180
+Chương 4: Khi bạn kiệt sức,
+có người hưởng lợi.
+
+321
+00:19:55,250 --> 00:19:58,565
+Hãy cùng lật mở mặt sau của tấm
+huy chương mang tên 'nỗ lực',
+
+322
+00:19:58,565 --> 00:20:02,280
+để xem ai mới thực sự là
+người đang thu về lợi nhuận…
+
+323
+00:20:02,280 --> 00:20:03,740
+từ chính sự mệt mỏi của bạn.
+
+324
+00:20:04,350 --> 00:20:07,560
+Khi bạn bước vào thế giới của những
+giải pháp “mì ăn liền” cho tâm hồn,
+
+325
+00:20:08,160 --> 00:20:11,090
+nơi sự kiệt sức được chữa
+trị bằng những kỳ nghỉ dưỡng,
+
+326
+00:20:11,090 --> 00:20:15,260
+và sự sụp đổ nội tâm được hàn
+gắn bằng những hũ nến thơm.
+
+327
+00:20:15,690 --> 00:20:19,810
+Từ bao giờ, “burnout” - một trạng
+thái sụp đổ năng lượng nghiêm trọng,
+
+328
+00:20:19,810 --> 00:20:23,790
+một hội chứng mà WHO phải
+liệt kê vào danh mục y tế,
+
+329
+00:20:23,790 --> 00:20:27,590
+một thứ cảm giác mà
+người trải qua nó mô tả
+
+330
+00:20:27,590 --> 00:20:32,520
+là “tro tàn lạnh lẽo” lại trở thành
+một cái cớ nhẹ tênh để bán mỹ phẩm?
+
+331
+00:20:32,520 --> 00:20:35,980
+Từ bao giờ, sự kiệt quệ về mặt sinh học
+
+332
+00:20:35,980 --> 00:20:39,410
+và tâm lý lại được giải quyết
+đơn giản bằng việc “đi trốn”?
+
+333
+00:20:39,410 --> 00:20:42,300
+Rất nhiều người có tầm ảnh
+hưởng vẫn sử dụng bừa bãi
+
+334
+00:20:42,300 --> 00:20:45,770
+các thuật ngữ chuyên ngành
+như trầm cảm, rối loạn lo âu,
+
+335
+00:20:45,770 --> 00:20:47,400
+và đặc biệt là burnout,
+
+336
+00:20:47,400 --> 00:20:50,270
+để tăng tính kịch tính cho
+câu chuyện nhằm bán hàng.
+
+337
+00:20:50,270 --> 00:20:57,760
+Trong bối cảnh đó, burnout không còn là một
+bệnh lý, nó trở thành một cơ hội kinh doanh.
+
+338
+00:20:57,760 --> 00:20:59,870
+Ngành công nghiệp chữa lành ra đời
+
+339
+00:20:59,870 --> 00:21:03,765
+và phát triển rực rỡ dựa trên
+chính sự kiệt quệ của bạn.
+
+340
+00:21:03,765 --> 00:21:10,660
+Trong tác phẩm “McMindfulness: How Mindfulness
+Became the New Capitalist Spirituality”,
+
+341
+00:21:10,660 --> 00:21:15,320
+giáo sư Ronald Purser đã sử
+dụng từ khóa “McMindfulness”
+
+342
+00:21:15,320 --> 00:21:20,180
+hay Chánh niệm kiểu McDonald's để
+mô tả cách mà các phương pháp tu tập
+
+343
+00:21:20,180 --> 00:21:23,805
+và trị liệu tâm lý bị biến tướng
+trong nền kinh tế thị trường.
+
+344
+00:21:23,805 --> 00:21:28,363
+Giống như món burger của McDonald's
+được sản xuất hàng loạt, nhanh gọn,
+
+345
+00:21:28,363 --> 00:21:31,760
+rẻ tiền để lấp đầy cái
+bụng đói trong chốc lát,
+
+346
+00:21:31,760 --> 00:21:37,200
+các sản phẩm chữa lành hiện nay cũng được
+thiết kế theo công thức tương tự là “Nhanh”,
+
+347
+00:21:37,200 --> 00:21:40,240
+“Dễ” và “Có tác động ngay”.
+
+348
+00:21:40,240 --> 00:21:45,440
+Nhưng bản chất của việc chữa lành burnout
+thực sự là một quá trình chậm rãi.
+
+349
+00:21:45,440 --> 00:21:48,520
+Nó đòi hỏi bạn phải đối
+diện với những tổn thương,
+
+350
+00:21:48,520 --> 00:21:51,680
+phải thiết lập lại ranh giới,
+phải thay đổi tư duy.
+
+351
+00:21:51,680 --> 00:21:54,853
+“Ngành công nghiệp chữa lành”
+đã thực hiện một cuộc đại phẫu,
+
+352
+00:21:54,853 --> 00:21:58,600
+cắt bỏ toàn bộ phần cốt lõi khó
+khăn của quá trình hồi phục,
+
+353
+00:21:58,600 --> 00:22:00,960
+chỉ giữ lại lớp vỏ bọc
+hào nhoáng bên ngoài.
+
+354
+00:22:01,410 --> 00:22:06,135
+Khi chữa lành trở thành hàng hóa, mục tiêu
+của người bán không phải là bạn khỏi bệnh,
+
+355
+00:22:06,135 --> 00:22:10,750
+mà là bạn thấy đỡ hơn một chút để
+tiếp tục quay lại guồng quay lao động,
+
+356
+00:22:10,750 --> 00:22:14,830
+kiếm tiền và quay lại mua tiếp
+gói dịch vụ chữa lành thứ hai.
+
+357
+00:22:14,830 --> 00:22:17,115
+Nếu McMindfulness là sản phẩm,
+
+358
+00:22:17,115 --> 00:22:21,375
+thì những người có tầm ảnh hưởng chính
+là những nhân viên bán hàng đại tài.
+
+359
+00:22:21,375 --> 00:22:23,935
+Sức mạnh của họ không nằm
+ở kiến thức chuyên môn,
+
+360
+00:22:23,935 --> 00:22:28,800
+mà nằm ở một thứ vũ khí tâm lý cực
+mạnh là sự chân thực được dàn dựng.
+
+361
+00:22:28,800 --> 00:22:33,555
+Trên mạng xã hội ngày nay,
+sự hoàn hảo bóng bẩy đã lỗi thời.
+
+362
+00:22:33,555 --> 00:22:35,940
+Xu hướng bây giờ là phải thật.
+
+363
+00:22:35,940 --> 00:22:40,400
+Các nhân vật này xuất hiện với gương
+mặt mộc hoặc trang điểm nhẹ như không,
+
+364
+00:22:40,400 --> 00:22:44,720
+quay vlog là dạng nhật ký
+hoặc quay video cá nhân,
+
+365
+00:22:44,720 --> 00:22:49,800
+người quay vlog trong phòng ngủ hơi bừa bộn
+một chút, chia sẻ về những lúc yếu lòng.
+
+366
+00:22:49,800 --> 00:22:53,720
+Điều này kích hoạt cơ chế mối
+quan hệ tương tác giả xã hội.
+
+367
+00:22:53,720 --> 00:22:57,000
+Bạn cảm thấy họ như bạn bè,
+như người thân.
+
+368
+00:22:57,000 --> 00:23:02,160
+Bạn cảm thấy được thấu hiểu và tin
+rằng họ cũng gặp vấn đề giống mình.
+
+369
+00:23:02,160 --> 00:23:06,520
+Chính cảm giác tin cậy này đã tước
+bỏ lớp phòng vệ lý trí của bạn.
+
+370
+00:23:06,520 --> 00:23:11,060
+Khi một người nổi tiếng nói rằng mình vượt qua
+burnout, họ thường đã ở vị thế thượng phong
+
+371
+00:23:11,060 --> 00:23:15,860
+- có nguồn lực tài chính vững chắc để
+không lo chết đói nếu nghỉ việc một tháng,
+
+372
+00:23:15,860 --> 00:23:19,655
+có sự tự chủ về thời gian
+để nghỉ ngơi khi muốn,
+
+373
+00:23:19,655 --> 00:23:26,570
+thậm chí có cả một ekip (là một nhóm người
+cùng phối hợp làm việc để hoàn thành một dự án,
+
+374
+00:23:26,570 --> 00:23:31,770
+sản phẩm hoặc mục tiêu chung) hỗ trợ phía
+sau để lo liệu những công việc lặt vặt.
+
+375
+00:23:31,770 --> 00:23:34,530
+Nếu bạn có điều kiện sống
+khác với những người này,
+
+376
+00:23:34,530 --> 00:23:38,605
+việc áp dụng chung một công thức sẽ
+không cho ra kết quả tốt như kỳ vọng.
+
+377
+00:23:38,605 --> 00:23:44,190
+Hệ quả của sự ngộ nhận tai hại này là bạn
+bắt đầu hoài nghi và đổ lỗi cho bản thân.
+
+378
+00:23:44,190 --> 00:23:47,810
+Nếu mình mệt, đó là do mình chưa
+biết cách buông bỏ như người này.
+
+379
+00:23:47,810 --> 00:23:52,010
+Nếu mình kiệt sức, đó là do mình
+chưa đủ yêu bản thân như người kia.
+
+380
+00:23:52,010 --> 00:23:57,830
+Còn nếu mình không hết mệt mỏi, chắc chắn
+là do tư duy của mình chưa đủ tích cực.
+
+381
+00:23:57,830 --> 00:24:03,730
+Một hậu quả thực tế và tàn nhẫn khác là
+vòng lặp địa ngục do mất mát tài chính.
+
+382
+00:24:03,730 --> 00:24:06,090
+Ngành công nghiệp chữa lành không hề rẻ.
+
+383
+00:24:06,090 --> 00:24:08,095
+Những buổi workshop, thiền định,
+
+384
+00:24:08,095 --> 00:24:12,300
+những chuyến đi tái tạo năng lượng,
+v.v tất cả đều có cái giá của nó.
+
+385
+00:24:12,300 --> 00:24:15,520
+Khi bạn đang burnout,
+năng suất làm việc giảm,
+
+386
+00:24:16,010 --> 00:24:21,345
+thu nhập có thể bị ảnh hưởng nhưng trong
+cơn hoảng loạn muốn thoát khỏi sự mệt mỏi,
+
+387
+00:24:21,345 --> 00:24:26,590
+bạn lại chi một số tiền lớn mà lẽ
+ra nên dùng làm quỹ dự phòng rủi ro
+
+388
+00:24:26,590 --> 00:24:30,345
+để có thể nghỉ việc tạm thời
+để mua các sản phẩm chữa lành.
+
+389
+00:24:30,345 --> 00:24:35,380
+Áp lực tài chính lúc này quay trở lại
+tấn công bạn với cường độ mạnh hơn,
+
+390
+00:24:35,380 --> 00:24:37,260
+kết cục là burnout càng nặng hơn.
+
+391
+00:24:37,260 --> 00:24:42,750
+Ai là người hưởng lợi từ sự kiệt sức của bạn,
+đến đây bạn đã có câu trả lời cho mình chưa?
+
+392
+00:24:43,270 --> 00:24:47,840
+Ngành công nghiệp chữa lành và hiệu ứng
+người nổi tiếng không phải là kẻ thù,
+
+393
+00:24:47,840 --> 00:24:52,260
+nhưng chúng là những nhà ảo thuật
+tài ba đang đánh tráo khái niệm
+
+394
+00:24:52,260 --> 00:24:55,380
+để kiếm lời trên sự tổn thương của bạn.
+
+395
+00:24:55,380 --> 00:24:59,940
+Nhận diện được sai lầm này là bước
+ngoặt quan trọng để bạn ngừng ném tiền
+
+396
+00:24:59,940 --> 00:25:02,960
+và niềm tin vào những nơi không thuộc về.
+
+397
+00:25:02,960 --> 00:25:04,400
+Bạn cần hiểu rằng,
+
+398
+00:25:04,400 --> 00:25:08,820
+không có con đường tắt nào để đi xuyên
+qua khu rừng cháy rụi của burnout.
+
+399
+00:25:08,820 --> 00:25:13,800
+Không có gói mì ăn liền nào đủ dinh
+dưỡng để hồi sinh một cơ thể đã suy kiệt.
+
+400
+00:25:13,800 --> 00:25:19,060
+Sự chữa lành thật sự không nằm ở những
+chuyến đi xa hoa hay những món đồ đắt tiền,
+
+401
+00:25:19,450 --> 00:25:23,460
+nó nằm ở một hành trình quay về
+bên trong đầy dũng cảm và kiên trì,
+
+402
+00:25:23,460 --> 00:25:27,420
+một hành trình mà chúng ta sẽ
+cùng nhau khám phá ở phần sau.
+
+403
+00:25:27,420 --> 00:25:30,630
+Chúng ta đang sống giữa
+một cơn bão thông tin,
+
+404
+00:25:30,630 --> 00:25:35,270
+nơi mọi thứ đều được đẩy lên mức
+khẩn cấp, giật gân và đầy kịch tính.
+
+405
+00:25:35,270 --> 00:25:38,620
+Nhưng giữa những âm thanh hỗn tạp đó,
+
+406
+00:25:38,620 --> 00:25:45,580
+trực giác của bạn đôi khi vẫn khẽ lên
+tiếng: hình như có điều gì đó sai sai.
+
+407
+00:25:46,470 --> 00:25:51,788
+Chương 5: Có 'mùi' bất
+ổn trong cách đưa tin!
+
+408
+00:25:51,788 --> 00:25:58,270
+Hãy tin vào sự nhạy bén đó và cùng đi tìm
+nguyên nhân thực sự ẩn sau những dòng chữ.
+
+409
+00:25:58,270 --> 00:26:02,680
+Nếu bạn gõ từ khóa burnout
+lên thanh tìm kiếm của Google,
+
+410
+00:26:03,120 --> 00:26:08,940
+thuật toán sẽ trả về hàng loạt kết quả với
+những tiêu đề quen thuộc như “Gen Z sợ họp,
+
+411
+00:26:09,340 --> 00:26:13,277
+ám ảnh deadline - Cảnh báo hội
+chứng burnout trong giới trẻ”,
+
+412
+00:26:13,277 --> 00:26:16,540
+“Cảnh báo hội chứng ‘Kiệt
+sức công việc’ ở giới trẻ”,
+
+413
+00:26:16,940 --> 00:26:21,500
+hay “Kiệt sức vì deadline cảnh báo hội
+chứng tâm thần công sở trong giới trẻ”.
+
+414
+00:26:21,500 --> 00:26:25,810
+Những dòng tít này xuất hiện
+lặp đi lặp lại trên các mặt báo,
+
+415
+00:26:25,810 --> 00:26:30,730
+tạp chí lối sống và các trang tin,
+hình thành nên một khuôn mẫu nhận thức
+
+416
+00:26:30,730 --> 00:26:34,795
+trong tâm trí đại chúng rằng
+burnout đi liền với công việc.
+
+417
+00:26:34,795 --> 00:26:36,890
+Cách diễn giải này không sai,
+
+418
+00:26:37,450 --> 00:26:39,630
+nhưng bị cắt gọt thiếu chiều sâu,
+
+419
+00:26:39,630 --> 00:26:43,010
+vô tình tạo ra những điểm mù
+trong cách công chúng nhận diện
+
+420
+00:26:43,010 --> 00:26:44,820
+và chữa trị vết thương tâm hồn này.
+
+421
+00:26:44,820 --> 00:26:49,220
+Quay lại với định nghĩa của
+Tổ chức Y tế Thế giới (WHO),
+
+422
+00:26:49,220 --> 00:26:53,745
+burnout chưa bao giờ được xem là
+một bệnh lý cá nhân phát sinh đơn lẻ
+
+423
+00:26:53,745 --> 00:26:58,180
+mà là kết quả của căng thẳng mãn
+tính không được quản lý hiệu quả.
+
+424
+00:26:58,180 --> 00:27:00,905
+Khi chỉ nhìn burnout
+qua lăng kính công việc,
+
+425
+00:27:00,905 --> 00:27:04,700
+chúng ta vô tình bỏ qua một
+thực tế tàn khốc của thế kỷ 21:
+
+426
+00:27:04,700 --> 00:27:08,710
+ranh giới giữa “làm việc” và
+“sống” đã hoàn toàn bị xóa nhòa.
+
+427
+00:27:08,710 --> 00:27:13,863
+Cần nhìn sâu hơn vào các nghiên cứu kinh
+điển của Christina Maslach và cộng sự.
+
+428
+00:27:13,863 --> 00:27:17,390
+Từ thập niên 90, Maslach đã chỉ ra
+
+429
+00:27:17,390 --> 00:27:21,950
+rằng burnout không hình thành từ một nguyên
+nhân đơn lẻ như “làm việc quá nhiều”.
+
+430
+00:27:21,950 --> 00:27:26,770
+Nó là kết quả của sự chồng chéo
+và đổ gãy giữa sáu yếu tố cốt lõi,
+
+431
+00:27:26,770 --> 00:27:31,030
+bao gồm quá tải, thiếu quyền
+kiểm soát, thiếu sự công nhận,
+
+432
+00:27:31,030 --> 00:27:35,470
+thiếu công bằng, thiếu kết nối
+xã hội và sự lệch pha giá trị.
+
+433
+00:27:35,470 --> 00:27:38,990
+Trong đời sống cá nhân của một
+công dân thời đại số như hiện nay,
+
+434
+00:27:38,990 --> 00:27:44,350
+sự quá tải mang một hình hài khác:
+sự quá tải nhận thức và cảm xúc.
+
+435
+00:27:44,350 --> 00:27:47,890
+Bạn không được trả lương
+cho việc lướt mạng xã hội,
+
+436
+00:27:47,890 --> 00:27:51,070
+nhưng não bộ của bạn vẫn
+phải “lao động” để lọc tin,
+
+437
+00:27:51,070 --> 00:27:54,270
+để so sánh, để cảm thấy
+ghen tị hoặc lo âu.
+
+438
+00:27:54,270 --> 00:27:58,770
+Đây là một dạng làm việc
+không lương kéo dài 24/7.
+
+439
+00:27:58,770 --> 00:28:02,650
+Tiếp theo yếu tố thứ hai
+là thiếu quyền kiểm soát.
+
+440
+00:28:02,650 --> 00:28:05,590
+Khi bạn không thể kiểm soát
+được lộ trình cuộc đời mình,
+
+441
+00:28:05,590 --> 00:28:08,003
+ngọn lửa hy vọng bên trong sẽ dần lụi tàn,
+
+442
+00:28:08,003 --> 00:28:13,680
+dẫn đến trạng thái kiệt quệ dù bạn không
+hề có một ông sếp độc tài nào cai quản.
+
+443
+00:28:13,680 --> 00:28:17,325
+Yếu tố thứ ba là thiếu sự công nhận.
+
+444
+00:28:17,325 --> 00:28:20,720
+Khi những nỗ lực thể hiện bản thân
+không nhận được phản hồi như ý,
+
+445
+00:28:20,720 --> 00:28:24,600
+hoặc khi chúng ta so sánh cuộc sống
+đầy rẫy khó khăn thử thách của mình
+
+446
+00:28:24,600 --> 00:28:27,740
+với hình ảnh hào nhoáng của
+người khác trên mạng xã hội,
+
+447
+00:28:27,740 --> 00:28:31,160
+cảm giác thiếu hụt giá
+trị sâu sắc sẽ nảy sinh.
+
+448
+00:28:31,160 --> 00:28:37,760
+Sự đứt gãy kết nối cộng đồng là yếu tố thứ tư,
+và có lẽ cũng là nghịch lý lớn nhất.
+
+449
+00:28:37,760 --> 00:28:42,100
+Chúng ta có hàng ngàn bạn bè trên mạng
+xã hội nhưng khó tìm được một người
+
+450
+00:28:42,100 --> 00:28:44,880
+để gọi điện lúc hai giờ sáng khi yếu lòng.
+
+451
+00:28:44,880 --> 00:28:47,300
+Yếu tố thứ năm là thiếu công bằng.
+
+452
+00:28:47,300 --> 00:28:50,560
+Việc chứng kiến những bất công,
+những tiêu cực xã hội,
+
+453
+00:28:50,560 --> 00:28:53,790
+hay sự chênh lệch giàu nghèo
+ngày càng lớn mà không thể làm gì
+
+454
+00:28:53,790 --> 00:28:57,550
+để thay đổi tạo ra một trạng
+thái căng thẳng đạo đức.
+
+455
+00:28:57,550 --> 00:29:01,930
+Cuối cùng, và quan trọng nhất,
+là sự lệch pha giá trị.
+
+456
+00:29:01,930 --> 00:29:07,230
+Đây là nguyên nhân sâu xa nhất dẫn đến
+cái gọi là “burnout hiện sinh” khi mắc kẹt
+
+457
+00:29:07,230 --> 00:29:13,190
+giữa những gì xã hội và gia đình kỳ vọng
+và những gì bản thân thực sự mong muốn.
+
+458
+00:29:13,190 --> 00:29:17,090
+Khi truyền thông chỉ tập trung vào
+công việc như nguyên nhân duy nhất,
+
+459
+00:29:17,090 --> 00:29:20,370
+một hệ quả âm thầm nhưng
+nghiêm trọng xảy ra,
+
+460
+00:29:20,370 --> 00:29:24,750
+tất cả những yếu tố phi nghề nghiệp
+kể trên bị đẩy ra ngoài tầm nhìn.
+
+461
+00:29:24,750 --> 00:29:29,710
+Sự giản lược này khiến nhiều người rơi
+vào một trạng thái lửng lơ đầy hoang mang.
+
+462
+00:29:29,710 --> 00:29:31,470
+Bạn nhận ra mình kiệt sức,
+
+463
+00:29:31,470 --> 00:29:33,030
+nhưng khi nhìn lại công việc,
+
+464
+00:29:33,030 --> 00:29:37,250
+bạn thấy nó vẫn ổn, lương
+vẫn đều, đồng nghiệp vẫn tốt.
+
+465
+00:29:37,250 --> 00:29:40,030
+Vậy tại sao cảm giác kiệt
+quệ ấy không biến mất?
+
+466
+00:29:40,030 --> 00:29:42,970
+Tại sao ngay cả khi bạn
+xin nghỉ phép, đi du lịch,
+
+467
+00:29:42,970 --> 00:29:48,030
+hay thậm chí bỏ việc để nghỉ ngơi,
+sự trống rỗng vẫn bám riết?
+
+468
+00:29:48,030 --> 00:29:50,230
+Tại sao giữa muôn vàn cách giải thích,
+
+469
+00:29:50,230 --> 00:29:53,990
+báo chí thường chọn đóng khung
+burnout gắn liền với công sở?
+
+470
+00:29:53,990 --> 00:29:57,610
+Câu trả lời nằm ở đặc thù
+của nền kinh tế chú ý,
+
+471
+00:29:57,610 --> 00:30:02,150
+nơi mà khả năng thu hút và duy trì
+sự quan tâm mới là yếu tố quan trọng.
+
+472
+00:30:02,150 --> 00:30:06,390
+Những nội dung “ăn tiền” nhất là những
+nội dung thu hút người đọc nhanh nhất,
+
+473
+00:30:06,390 --> 00:30:08,270
+cho người đọc cảm giác “ừ,
+
+474
+00:30:08,270 --> 00:30:12,610
+đúng trường hợp của mình” bùng lên
+trong vỏn vẹn ba giây đầu tiên.
+
+475
+00:30:12,610 --> 00:30:15,070
+Chúng ta cần phải dũng cảm thừa nhận rằng,
+
+476
+00:30:15,070 --> 00:30:20,790
+nguy cơ burnout đến từ nhiều nguồn và đã
+hoàn toàn vượt ra khỏi bốn bức tường công sở.
+
+477
+00:30:20,790 --> 00:30:24,490
+Đó là sự sụp đổ trong mối quan
+hệ giữa con người và công việc,
+
+478
+00:30:24,490 --> 00:30:27,190
+giữa cá nhân và xã hội,
+và quan trọng nhất,
+
+479
+00:30:27,190 --> 00:30:32,408
+giữa những gì ta đang sống với những
+gì ta thực sự coi là có ý nghĩa.
+
+480
+00:30:32,408 --> 00:30:35,720
+Để thực sự thoát khỏi burnout,
+
+481
+00:30:35,720 --> 00:30:40,020
+ta cần học cách ứng phó và vượt
+qua burnout càng sớm càng tốt.
+
+482
+00:30:40,020 --> 00:30:44,678
+“Kỹ năng” này, thiết nghĩ cũng quan trọng như
+những bộ kĩ năng khác mà thời đại yêu cầu.
+
+483
+00:30:44,678 --> 00:30:50,265
+Bởi nguy cơ gây burnout đang xuất hiện ngày
+càng nhiều, len lỏi vào mọi mặt của đời sống,
+
+484
+00:30:50,265 --> 00:30:54,570
+không chỉ là chuyện “vắt kiệt sức”
+để lo cái ăn cái mặc đủ đầy như xưa.
+
+485
+00:30:54,570 --> 00:30:59,180
+“Burnout - một khái niệm khoa học có
+lịch sử nghiên cứu dày dặn suốt 50 năm
+
+486
+00:30:59,180 --> 00:31:04,420
+với vô số nghiên cứu học thuật, đang gặp
+nhiều những định kiến hoặc hiểu lầm sâu sắc.”
+
+487
+00:31:04,420 --> 00:31:07,345
+Có những mệt mỏi không
+đến từ thế giới bên ngoài,
+
+488
+00:31:07,345 --> 00:31:10,890
+mà âm thầm lớn dần trong chính tâm hồn ta.
+
+489
+00:31:10,890 --> 00:31:13,210
+Vậy điều gì đã khiến ta kiệt sức?
+
+490
+00:31:13,210 --> 00:31:15,860
+Đâu là gốc rễ của những tổn thương ấy?
+
+491
+00:31:15,860 --> 00:31:20,090
+Hãy cùng bước vào Phần hai:
+Tro tàn để tìm câu trả lời.
+
+492
+00:31:20,480 --> 00:31:24,520
+Chương sáu. Tạm bợ không trị được burnout.
+
+493
+00:31:24,520 --> 00:31:28,070
+Trước hết, chúng ta cần làm rõ một điều:
+
+494
+00:31:28,070 --> 00:31:33,633
+Burnout không thể được giải quyết bằng những
+biện pháp tạm bợ hay một thái độ chủ quan.
+
+495
+00:31:33,633 --> 00:31:37,550
+Hãy cùng nhìn vào câu
+chuyện của một nàng thơ.
+
+496
+00:31:37,550 --> 00:31:42,095
+Cô quyết định bỏ việc một tháng,
+đến Đà Lạt để thoát khỏi Burnout.
+
+497
+00:31:42,095 --> 00:31:47,210
+Nhưng liệu một chuyến đi ngắn ngày có
+thể hồi sinh một tâm hồn đã hóa tro tàn,
+
+498
+00:31:47,210 --> 00:31:50,030
+một cơ thể đã cạn kiệt sức lực?
+
+499
+00:31:50,030 --> 00:31:55,515
+Cũng giống như việc ta cố chữa một vết
+thương sâu bằng một miếng băng cá nhân,
+
+500
+00:31:55,515 --> 00:32:00,235
+cách làm ấy nhanh nhưng khó có thể
+giải quyết được tận gốc vấn đề.
+
+501
+00:32:00,235 --> 00:32:04,610
+Người ta hay dùng lẫn lộn
+stress, mệt mỏi và burnout.
+
+502
+00:32:04,610 --> 00:32:07,473
+Nhưng đó là ba trạng thái khác nhau.
+
+503
+00:32:07,473 --> 00:32:12,590
+Stress là phản ứng tự nhiên trước
+áp lực, và mang tính tạm thời.
+
+504
+00:32:12,590 --> 00:32:15,550
+Có khi nó còn là căng thẳng tích cực.
+
+505
+00:32:15,550 --> 00:32:18,090
+Nó khiến ta hứng thú và tập trung hơn.
+
+506
+00:32:18,090 --> 00:32:23,130
+Tôi cũng từng bị stress khi viết những
+chương phải nghiên cứu sâu cho cuốn sách này.
+
+507
+00:32:23,130 --> 00:32:26,435
+Bạn có nhớ cảm giác bồn chồn,
+khó ngủ như vậy không?
+
+508
+00:32:26,435 --> 00:32:30,170
+Cảm giác stress giống như
+chết đuối trong một bể nước.
+
+509
+00:32:30,170 --> 00:32:35,415
+Bạn vùng vẫy, nhưng vẫn tin rằng
+nếu bơi đủ nhanh, mình sẽ ổn.
+
+510
+00:32:35,415 --> 00:32:38,030
+Còn mệt mỏi thể chất thì khác.
+
+511
+00:32:38,030 --> 00:32:41,450
+Nó giống như chạy đường
+dài, cơ bắp đòi nghỉ.
+
+512
+00:32:41,450 --> 00:32:44,230
+Một giấc ngủ sâu thường đủ để hồi lại.
+
+513
+00:32:44,230 --> 00:32:46,430
+Nhưng burnout thì khác.
+
+514
+00:32:46,430 --> 00:32:50,070
+Vô cảm. Rã rời. Mất động lực.
+
+515
+00:32:50,070 --> 00:32:52,755
+Lúc stress, ta còn vùng vẫy.
+
+516
+00:32:52,755 --> 00:32:55,375
+Lúc burnout, ta chỉ muốn buông.
+
+517
+00:32:55,375 --> 00:32:59,590
+Nhìn vào danh sách công việc,
+thấy chẳng còn việc nào quan trọng.
+
+518
+00:32:59,590 --> 00:33:06,620
+Và trong đầu có một giọng nói rất khẽ:
+dù mình có cố gắng hay không, thì cũng thế thôi.
+
+519
+00:33:06,620 --> 00:33:10,368
+Đó là lý do nghỉ ngơi thông
+thường thường thất bại.
+
+520
+00:33:10,368 --> 00:33:15,215
+Khi bị stress, một chuyến đi
+giúp hệ thần kinh thả lỏng.
+
+521
+00:33:15,215 --> 00:33:20,450
+Nhưng với burnout, vài ngày nghỉ không
+lấp được khoảng trống trong tâm hồn.
+
+522
+00:33:20,450 --> 00:33:24,875
+Khoảng nghỉ qua đi, nguyên nhân
+gây kiệt sức cho bạn vẫn còn đó.
+
+523
+00:33:24,875 --> 00:33:28,490
+Đôi khi việc di chuyển
+còn khiến cơ thể mệt thêm.
+
+524
+00:33:28,490 --> 00:33:31,830
+Vì thế, đi chơi mà ta vẫn thấy có lỗi.
+
+525
+00:33:31,830 --> 00:33:34,410
+Bạn đã bao giờ có cảm giác đó chưa?
+
+526
+00:33:34,410 --> 00:33:36,960
+Còn tôi, đã từng.
+
+527
+00:33:36,960 --> 00:33:41,230
+Nguy hiểm thực sự là burnout kéo
+dài có thể trượt sang trầm cảm.
+
+528
+00:33:41,620 --> 00:33:44,530
+Giới khoa học vẫn đang tranh
+luận về mối quan hệ này.
+
+529
+00:33:44,530 --> 00:33:49,160
+Nhưng tôi hiểu rõ một điều: hai tình
+trạng này có nhiều triệu chứng chồng lấp.
+
+530
+00:33:49,160 --> 00:33:51,740
+Chán nản, mất hứng thú,
+
+531
+00:33:51,740 --> 00:33:54,410
+hay cảm thấy bản thân không có giá trị
+
+532
+00:33:54,410 --> 00:33:57,800
+là những trải nghiệm cần được
+nhìn kỹ khi kiệt sức kéo dài.
+
+533
+00:33:58,340 --> 00:34:02,540
+Chỉ nhìn vài dấu hiệu giống nhau,
+rất khó biết mình đang trải qua điều gì.
+
+534
+00:34:02,540 --> 00:34:04,080
+Hãy hình dung thế này.
+
+535
+00:34:04,600 --> 00:34:10,130
+Nếu bạn cứ dùng những miếng băng tạm bợ để
+che một vết thương sâu, điều gì sẽ xảy ra?
+
+536
+00:34:10,130 --> 00:34:15,070
+Lơ là một chút, bạn đã có thể
+trượt sang địa hạt của trầm cảm.
+
+537
+00:34:15,070 --> 00:34:17,180
+Vậy chúng ta phải làm gì?
+
+538
+00:34:17,180 --> 00:34:19,265
+Có phải là vô phương cứu chữa không?
+
+539
+00:34:19,265 --> 00:34:24,800
+Không. Nhận diện đúng kẻ
+thù là một nửa chiến thắng.
+
+540
+00:34:24,800 --> 00:34:29,120
+Nếu bạn kiên nhẫn nghe đến
+đây, bạn đã làm rất tốt.
+
+541
+00:34:29,120 --> 00:34:34,800
+Chương bảy. Nguy cơ
+burnout mới: nỗi sợ bỏ lỡ.
+
+542
+00:34:34,800 --> 00:34:39,077
+Burnout không chỉ đến từ khối lượng
+công việc hay một môi trường độc hại.
+
+543
+00:34:39,077 --> 00:34:46,890
+Trong thời đại số, còn có một kẻ tinh
+vi hơn: FOMO, nỗi sợ bị bỏ lại phía sau.
+
+544
+00:34:47,790 --> 00:34:50,070
+FOMO không đánh gục ta ngay lập tức.
+
+545
+00:34:50,600 --> 00:34:53,473
+Nó khiến thần kinh luôn
+trong trạng thái cảnh giác.
+
+546
+00:34:53,473 --> 00:34:56,970
+Một thông báo mới,
+một bài đăng khoe thành tích,
+
+547
+00:34:57,520 --> 00:35:01,860
+và câu hỏi quen thuộc lại
+hiện lên: còn mình thì sao?
+
+548
+00:35:01,860 --> 00:35:05,110
+Vấn đề không phải là FOMO
+khiến ta muốn nhiều hơn.
+
+549
+00:35:05,780 --> 00:35:08,730
+Vấn đề là nó khiến ta
+không bao giờ thấy đủ.
+
+550
+00:35:08,730 --> 00:35:15,190
+Khi cảm giác chưa đủ trở thành trạng thái
+nền, burnout chỉ còn là chuyện thời gian.
+
+551
+00:35:15,190 --> 00:35:17,690
+FOMO hiếm khi bị gọi đúng tên.
+
+552
+00:35:18,260 --> 00:35:25,300
+Nó thường được khoác lên những từ nghe
+tích cực: năng động, cầu tiến, ham học hỏi.
+
+553
+00:35:25,750 --> 00:35:26,590
+Hiểu đơn giản,
+
+554
+00:35:27,060 --> 00:35:32,850
+FOMO là nỗi lo dai dẳng rằng người khác đang
+có những cơ hội hay thành tựu mà mình bỏ lỡ.
+
+555
+00:35:32,850 --> 00:35:38,840
+Điểm cốt lõi không nằm ở việc muốn có,
+mà ở chỗ sợ không kịp có.
+
+556
+00:35:39,230 --> 00:35:42,030
+Ở Việt Nam, nó còn là nỗi sợ tụt hậu.
+
+557
+00:35:42,580 --> 00:35:44,290
+Thấy bạn bè liên tục thêm thành tích,
+
+558
+00:35:44,700 --> 00:35:48,625
+ta phải chạy nhanh hơn để theo kịp
+những cột mốc mà xã hội ngưỡng mộ.
+
+559
+00:35:48,625 --> 00:35:54,410
+Nhiều sinh viên cho biết họ lo âu khi không
+thể thường xuyên kiểm tra mạng xã hội,
+
+560
+00:35:54,410 --> 00:35:55,930
+vì sợ bỏ lỡ điều gì đó.
+
+561
+00:35:56,370 --> 00:35:59,390
+FOMO còn quay trong một
+vòng xoắn với mạng xã hội.
+
+562
+00:35:59,390 --> 00:36:01,910
+Khi nhu cầu được công
+nhận chưa được đáp ứng,
+
+563
+00:36:02,340 --> 00:36:05,310
+ta tìm đến mạng xã hội như
+liều giảm đau tạm thời.
+
+564
+00:36:05,900 --> 00:36:10,890
+Nhưng ở đó, ta chỉ thấy khoảnh khắc đẹp nhất
+của người khác, đã được chọn lọc kỹ càng.
+
+565
+00:36:10,890 --> 00:36:14,410
+So với những khoảnh khắc ấy,
+ta lại thấy bản thân mình thiếu.
+
+566
+00:36:14,410 --> 00:36:20,110
+Thông báo liên tục, story biến mất sau
+hai mươi bốn giờ, đồng hồ đếm ngược.
+
+567
+00:36:20,460 --> 00:36:24,830
+Tất cả cùng thì thầm:
+nếu không vào ngay, bạn sẽ bỏ lỡ.
+
+568
+00:36:24,830 --> 00:36:28,970
+Và càng kiểm tra, ta càng
+thấy mình đang tụt lại.
+
+569
+00:36:29,480 --> 00:36:31,770
+FOMO dẫn đến burnout bằng ba con đường.
+
+570
+00:36:32,360 --> 00:36:36,103
+Con đường thứ nhất là giữ ta trong
+trạng thái cảnh giác kéo dài.
+
+571
+00:36:36,103 --> 00:36:40,610
+Xong một việc có hạn chót,
+ít nhất bạn biết áp lực đã qua.
+
+572
+00:36:40,610 --> 00:36:42,570
+Còn khi lo bỏ lỡ,
+
+573
+00:36:42,570 --> 00:36:48,750
+vừa xong việc này bạn đã tự hỏi có cơ
+hội hay thông tin nào mình chưa nắm.
+
+574
+00:36:48,750 --> 00:36:51,850
+Khi đầu óc lúc nào cũng
+chờ xem còn gì mới,
+
+575
+00:36:51,850 --> 00:36:55,510
+thời gian nghỉ khó đem lại
+cảm giác được nghỉ thật sự.
+
+576
+00:36:55,510 --> 00:36:58,635
+Con đường thứ hai là công việc bị cắt vụn.
+
+577
+00:36:58,635 --> 00:37:03,755
+Mỗi lần mở điện thoại vì sợ bỏ lỡ,
+não bộ lại phải chuyển ngữ cảnh.
+
+578
+00:37:03,755 --> 00:37:08,480
+Khi quay lại, bạn mất thêm thời
+gian để nhớ mình đang làm đến đâu.
+
+579
+00:37:08,480 --> 00:37:12,690
+Việc tưởng chỉ mất vài phút,
+cuối cùng có thể bào mòn cả ngày làm việc.
+
+580
+00:37:12,690 --> 00:37:17,470
+Muốn bù lại, bạn phải làm thêm,
+nhưng vẫn thấy mình kém hiệu quả.
+
+581
+00:37:17,470 --> 00:37:21,955
+Lúc này, tự trách dễ kéo đến,
+và động lực cứ thế mòn đi.
+
+582
+00:37:21,955 --> 00:37:26,650
+Con đường thứ ba là nhận quá
+nhiều việc vì khó nói không.
+
+583
+00:37:26,650 --> 00:37:30,110
+Mỗi lời mời đều có vẻ
+như cơ hội cuối cùng.
+
+584
+00:37:30,110 --> 00:37:34,490
+Thế là bạn đồng ý thêm một việc,
+rồi thêm một việc nữa.
+
+585
+00:37:34,490 --> 00:37:39,290
+Lịch kín dần, khoảng nghỉ biến mất,
+giấc ngủ cũng bị ảnh hưởng.
+
+586
+00:37:39,290 --> 00:37:42,290
+Cơ thể chưa kịp hồi sức đã phải gánh thêm.
+
+587
+00:37:42,290 --> 00:37:49,213
+Khi nhịp ấy kéo dài, bạn dễ xuống sức nhanh hơn,
+dễ bực bội và ít muốn bắt đầu điều mới.
+
+588
+00:37:49,213 --> 00:37:52,635
+Burnout lúc này không
+đến từ việc làm quá ít,
+
+589
+00:37:52,635 --> 00:37:55,910
+mà vì bạn không bao giờ
+được dừng lại trọn vẹn.
+
+590
+00:37:55,910 --> 00:38:02,725
+Ở Việt Nam, FOMO còn được nuôi từ rất sớm
+bằng một câu quen thuộc: con nhà người ta.
+
+591
+00:38:02,725 --> 00:38:06,480
+Câu ấy thường được nói với
+giọng nhắc nhở, động viên.
+
+592
+00:38:06,480 --> 00:38:09,625
+Nhưng khi so sánh trở
+thành ngôn ngữ hằng ngày,
+
+593
+00:38:09,625 --> 00:38:13,745
+ta dễ đo giá trị của mình
+bằng vị trí so với người khác.
+
+594
+00:38:13,745 --> 00:38:17,445
+Và luôn có một “con nhà
+người ta” khác để đuổi theo.
+
+595
+00:38:17,445 --> 00:38:19,965
+Trước kia, phạm vi so sánh còn hẹp.
+
+596
+00:38:19,965 --> 00:38:23,310
+Giờ mạng xã hội đưa mọi cột mốc
+của người khác đến trước mắt ta.
+
+597
+00:38:23,920 --> 00:38:29,075
+Để khỏi tụt lại, ta làm nhiều hơn,
+nhanh hơn và nghỉ ít hơn.
+
+598
+00:38:29,075 --> 00:38:33,755
+Với học sinh và sinh viên, những so
+sánh này chạm vào các câu hỏi nền tảng.
+
+599
+00:38:33,755 --> 00:38:35,475
+Mình có đủ giỏi không?
+
+600
+00:38:35,475 --> 00:38:37,480
+Mình có đáng được công nhận không?
+
+601
+00:38:37,480 --> 00:38:39,455
+Mình có đang đi đúng hướng không?
+
+602
+00:38:39,455 --> 00:38:43,995
+Ở tuổi này, người học cần được
+thử, được sai, được chậm lại.
+
+603
+00:38:43,995 --> 00:38:47,795
+Nhưng họ thường sống trong một hệ
+thống đòi hỏi kết quả liên tục.
+
+604
+00:38:47,795 --> 00:38:50,615
+Điều họ sợ không chỉ là bỏ lỡ cơ hội.
+
+605
+00:38:50,615 --> 00:38:54,835
+Họ còn sợ mình kém giá trị
+nếu đi chậm hơn người khác.
+
+606
+00:38:54,835 --> 00:39:00,540
+Mỗi điểm số, mỗi thành tích của bạn bè
+đều trở thành một phép đo cho câu hỏi:
+
+607
+00:39:00,540 --> 00:39:01,920
+mình có đủ tốt không?
+
+608
+00:39:02,550 --> 00:39:06,390
+Trong học tập, burnout thường
+nảy sinh theo ba cơ chế.
+
+609
+00:39:06,390 --> 00:39:10,010
+Thứ nhất, người học nỗ lực
+liên tục vì sợ tụt lại.
+
+610
+00:39:10,010 --> 00:39:15,980
+Việc học dần xa cảm giác tò mò ban đầu,
+trong khi đầu óc hầu như không có lúc nghỉ.
+
+611
+00:39:15,980 --> 00:39:19,130
+Thứ hai, môi trường hiếm khi cho phép sai.
+
+612
+00:39:19,130 --> 00:39:24,660
+Sai sót bị xem là kém cỏi, nên nhiều
+người giấu mệt và tiếp tục gồng.
+
+613
+00:39:24,660 --> 00:39:27,970
+Thứ ba, họ ít quyền điều chỉnh nhịp học.
+
+614
+00:39:27,970 --> 00:39:32,190
+Lịch học, bài tập,
+kỳ thi đều đã được sắp sẵn.
+
+615
+00:39:32,190 --> 00:39:37,370
+Khi vẫn phải đạt kết quả mà không thể
+đổi nhịp, người học dễ thấy bất lực.
+
+616
+00:39:37,370 --> 00:39:42,210
+Họ vừa cạn năng lượng, vừa mất
+cảm giác làm chủ chính mình.
+
+617
+00:39:42,210 --> 00:39:47,978
+Rời khỏi vòng xoáy so sánh
+và nỗi lo bị bỏ lại phía sau,
+
+618
+00:39:47,978 --> 00:39:52,770
+chúng ta sẽ tiếp tục khám phá một nguy
+cơ khác của burnout trong Chương 8:
+
+619
+00:39:52,770 --> 00:39:57,168
+Nguy cơ burnout mới –
+Những mối quan hệ tệ hại.
+
+620
+00:39:57,168 --> 00:40:01,090
+Burnout không chỉ xuất hiện ở văn phòng,
+
+621
+00:40:01,090 --> 00:40:04,710
+giảng đường hay sau những ngày phải
+giải quyết hàng loạt công việc.
+
+622
+00:40:04,710 --> 00:40:06,770
+Đôi khi, nó lại bắt đầu từ chính
+
+623
+00:40:06,770 --> 00:40:10,020
+những mối quan hệ rất đỗi bình
+thường trong cuộc sống hằng ngày.
+
+624
+00:40:10,020 --> 00:40:14,850
+Bạn hãy thử hình dung: Sau một ngày
+nói chuyện với rất nhiều người,
+
+625
+00:40:14,850 --> 00:40:19,870
+trả lời hết tin nhắn này đến tin nhắn khác,
+rồi tham gia thêm vài cuộc gọi trực tuyến,
+
+626
+00:40:19,870 --> 00:40:22,830
+cuối cùng bạn cũng có
+thể khép lại một ngày.
+
+627
+00:40:22,830 --> 00:40:27,290
+Thế nhưng, thay vì cảm thấy thoải mái,
+bạn lại thấy người mệt rã rời,
+
+628
+00:40:27,290 --> 00:40:31,360
+đầu óc trống rỗng, tâm trạng
+tụt xuống mà chẳng hiểu vì sao.
+
+629
+00:40:31,360 --> 00:40:34,180
+Không có chuyện gì đặc biệt xảy ra.
+
+630
+00:40:34,180 --> 00:40:35,945
+Cũng chẳng có ai làm tổn thương bạn.
+
+631
+00:40:35,945 --> 00:40:38,080
+Vậy mà bạn vẫn cảm thấy kiệt sức.
+
+632
+00:40:38,760 --> 00:40:41,170
+Đó chính là một nghịch lý của thời đại số:
+
+633
+00:40:41,170 --> 00:40:43,350
+Chúng ta hiếm khi phải ở một mình,
+
+634
+00:40:43,350 --> 00:40:46,680
+nhưng lại ngày càng ít cảm
+thấy mình thực sự được nâng đỡ.
+
+635
+00:40:46,680 --> 00:40:51,300
+Xét về mặt sinh học, những mối quan hệ
+an toàn có thể giúp hệ thần kinh dịu lại,
+
+636
+00:40:51,300 --> 00:40:54,240
+giảm căng thẳng và hỗ trợ cơ thể phục hồi.
+
+637
+00:40:54,240 --> 00:40:59,680
+Điều này cũng được thể hiện trong
+nghiên cứu của Cohen và Wills năm 1985.
+
+638
+00:40:59,680 --> 00:41:04,660
+Nghiên cứu chỉ ra rằng sự hỗ trợ từ những
+người xung quanh có tác dụng như một “bộ đệm”,
+
+639
+00:41:04,660 --> 00:41:09,080
+giúp giảm những ảnh hưởng tiêu cực của căng
+thẳng đối với sức khỏe thể chất và tinh thần.
+
+640
+00:41:09,080 --> 00:41:13,260
+Nói cách khác, khi có những mối
+quan hệ đủ an toàn và tin cậy,
+
+641
+00:41:13,260 --> 00:41:16,480
+chúng ta sẽ có thêm điểm
+tựa để vượt qua áp lực.
+
+642
+00:41:16,480 --> 00:41:19,860
+Nhưng nếu những mối quan hệ ấy
+không còn mang lại sự nâng đỡ,
+
+643
+00:41:19,860 --> 00:41:23,133
+căng thẳng sẽ không được
+giải tỏa mà cứ thế tích tụ.
+
+644
+00:41:23,133 --> 00:41:26,600
+Lâu dần, nó có thể trở thành
+stress xã hội mãn tính.
+
+645
+00:41:26,600 --> 00:41:30,940
+Và trong nhiều trường hợp, burnout
+chính là kết quả của quá trình đó.
+
+646
+00:41:30,940 --> 00:41:32,640
+Điều đáng nói là những mối quan hệ
+
+647
+00:41:32,640 --> 00:41:36,240
+trong thời đại số thường không
+gây kiệt sức theo cách dễ nhận ra.
+
+648
+00:41:36,240 --> 00:41:41,000
+Chúng ta không nhất thiết phải cãi vã,
+xung đột hay bị ai đó làm tổn thương.
+
+649
+00:41:41,000 --> 00:41:44,105
+Đôi khi, vấn đề chỉ nằm
+ở việc phải luôn có mặt,
+
+650
+00:41:44,105 --> 00:41:47,185
+phải trả lời đúng lúc,
+phải giữ hình ảnh phù hợp
+
+651
+00:41:47,185 --> 00:41:50,885
+và phải điều chỉnh cảm xúc sao cho
+đáp ứng được mong đợi của người khác.
+
+652
+00:41:50,885 --> 00:41:56,005
+Trong nghiên cứu về burnout, có một khái
+niệm rất quan trọng là kiệt quệ cảm xúc,
+
+653
+00:41:56,005 --> 00:41:58,425
+hay emotional exhaustion.
+
+654
+00:41:58,425 --> 00:42:03,385
+Đây được xem là thành phần trung tâm và cũng
+là biểu hiện xuất hiện sớm nhất của burnout.
+
+655
+00:42:03,385 --> 00:42:05,525
+Bạn có thể hiểu đơn giản thế này:
+
+656
+00:42:05,525 --> 00:42:08,705
+Khi phải liên tục dành năng
+lượng cảm xúc cho người khác,
+
+657
+00:42:08,705 --> 00:42:11,905
+nhưng lại không có đủ thời
+gian để nghỉ ngơi và phục hồi,
+
+658
+00:42:11,905 --> 00:42:16,998
+chúng ta sẽ dần cảm thấy trống rỗng,
+mệt mỏi và muốn giữ khoảng cách với mọi người.
+
+659
+00:42:16,998 --> 00:42:21,790
+Nhiều người trẻ mô tả trạng thái ấy bằng
+một câu rất quen thuộc: “Mình không ghét ai,
+
+660
+00:42:21,790 --> 00:42:23,750
+nhưng không còn sức để nói chuyện.”
+
+661
+00:42:23,750 --> 00:42:27,020
+Công nghệ cũng khiến tình trạng
+này trở nên khó nhận ra hơn.
+
+662
+00:42:27,020 --> 00:42:31,160
+Nó không nhất thiết phá hủy các mối
+quan hệ bằng những xung đột ồn ào.
+
+663
+00:42:31,160 --> 00:42:35,700
+Thay vào đó, nó âm thầm làm thay
+đổi cách chúng ta giao tiếp.
+
+664
+00:42:35,700 --> 00:42:41,653
+Khi trò chuyện qua màn hình, nhiều tín hiệu
+vốn có trong giao tiếp trực tiếp sẽ bị mất đi.
+
+665
+00:42:41,653 --> 00:42:47,900
+Chẳng hạn như ánh mắt, ngôn ngữ cơ thể hay
+nhịp điệu tự nhiên của một cuộc trò chuyện.
+
+666
+00:42:47,900 --> 00:42:53,820
+Vì thế, đôi khi chúng ta phải tốn nhiều công
+sức hơn để hiểu người đối diện đang nghĩ gì,
+
+667
+00:42:53,820 --> 00:42:55,140
+cảm thấy thế nào.
+
+668
+00:42:55,140 --> 00:42:59,004
+Đây cũng là điều được giải thích
+trong Media Naturalness Theory
+
+669
+00:42:59,004 --> 00:43:04,020
+hay còn được biết đến là lý thuyết về tính
+tự nhiên của phương tiện truyền thông.
+
+670
+00:43:04,020 --> 00:43:05,380
+Theo lý thuyết này,
+
+671
+00:43:05,380 --> 00:43:09,440
+khi hình thức giao tiếp càng xa với
+cách con người tương tác tự nhiên,
+
+672
+00:43:09,440 --> 00:43:13,380
+chúng ta càng phải tiêu tốn nhiều
+năng lượng nhận thức để hiểu nhau.
+
+673
+00:43:13,380 --> 00:43:17,370
+Một ví dụ khác là phubbing là
+hành vi chú ý vào điện thoại
+
+674
+00:43:17,370 --> 00:43:19,220
+trong khi đang ở cùng người khác.
+
+675
+00:43:19,750 --> 00:43:24,380
+Có thể bạn đã từng gặp tình huống này:
+Hai người đang ngồi cạnh nhau,
+
+676
+00:43:24,380 --> 00:43:26,860
+nhưng một người liên tục
+nhìn vào màn hình điện thoại.
+
+677
+00:43:26,860 --> 00:43:30,680
+Hành vi tưởng như rất nhỏ ấy có
+liên quan đến cảm giác bị bỏ rơi,
+
+678
+00:43:30,680 --> 00:43:34,740
+làm giảm sự hài lòng trong mối
+quan hệ và gia tăng căng thẳng.
+
+679
+00:43:34,740 --> 00:43:38,980
+Thời đại số khiến ranh giới giữa
+các mối quan hệ ngày càng mờ nhạt.
+
+680
+00:43:38,980 --> 00:43:44,180
+Bạn bè, đồng nghiệp và người quen
+đều xuất hiện trên cùng một nền tảng,
+
+681
+00:43:44,180 --> 00:43:46,540
+kéo theo kỳ vọng phải
+phản hồi nhanh chóng.
+
+682
+00:43:46,540 --> 00:43:51,460
+Việc duy trì những mối quan hệ không có giờ
+nghỉ dần trở thành một dạng lao động cảm xúc:
+
+683
+00:43:51,460 --> 00:43:56,620
+phải lắng nghe, an ủi và điều chỉnh cảm
+xúc để đáp ứng mong đợi của người khác.
+
+684
+00:43:57,000 --> 00:44:01,360
+Đây cũng là nguồn gây burnout,
+thể hiện qua ba kiểu quan hệ phổ biến.
+
+685
+00:44:01,360 --> 00:44:04,510
+Thứ nhất, những mối quan hệ “luôn online”,
+
+686
+00:44:04,510 --> 00:44:08,440
+khiến chúng ta luôn chờ đợi và lo
+lắng khi tin nhắn chưa được phản hồi.
+
+687
+00:44:08,930 --> 00:44:12,010
+Thứ hai, những mối quan hệ
+thiếu ranh giới cảm xúc,
+
+688
+00:44:12,010 --> 00:44:14,220
+khi một người liên tục an ủi,
+
+689
+00:44:14,220 --> 00:44:17,810
+lắng nghe người khác nhưng lại không
+nhận được sự nâng đỡ tương xứng.
+
+690
+00:44:18,600 --> 00:44:23,040
+Một sinh viên từng chia sẻ: “Em không
+dám tắt điện thoại vì sợ bạn buồn.
+
+691
+00:44:23,510 --> 00:44:27,635
+Nhưng càng ngày em càng mệt,
+chỉ là không biết nói với ai.”
+
+692
+00:44:27,635 --> 00:44:31,425
+Thứ ba, những mối quan hệ thiếu chiều sâu.
+
+693
+00:44:31,425 --> 00:44:36,078
+Nghiên cứu của Chou và
+Edge năm 2012 cho thấy,
+
+694
+00:44:36,078 --> 00:44:39,570
+việc thường xuyên tiếp xúc với
+hình ảnh cuộc sống được chọn lọc
+
+695
+00:44:39,570 --> 00:44:43,970
+trên mạng xã hội có thể làm gia
+tăng sự so sánh và cảm giác cô đơn,
+
+696
+00:44:43,970 --> 00:44:46,540
+dù chúng ta vẫn tương
+tác với rất nhiều người.
+
+697
+00:44:46,540 --> 00:44:49,000
+Nhìn lại ba kiểu quan hệ vừa kể,
+
+698
+00:44:49,000 --> 00:44:54,160
+chúng ta có thể thấy điểm chung không
+nằm ở việc có bao nhiêu mối quan hệ,
+
+699
+00:44:54,160 --> 00:44:55,930
+hay chúng tồn tại dưới hình thức nào.
+
+700
+00:44:56,320 --> 00:45:01,150
+Điều quan trọng hơn cả là những mối quan hệ
+ấy có thực sự mang lại sự nâng đỡ hay không.
+
+701
+00:45:01,150 --> 00:45:05,030
+Nếu một mối quan hệ liên tục
+đòi hỏi chúng ta phải đáp ứng,
+
+702
+00:45:05,030 --> 00:45:07,000
+nhưng lại không cho
+phép chúng ta nghỉ ngơi;
+
+703
+00:45:07,000 --> 00:45:10,530
+nếu nó lấy đi năng lượng mà
+không mang lại sự bù đắp,
+
+704
+00:45:10,530 --> 00:45:15,160
+thì sớm muộn gì cả cơ thể lẫn
+tâm trí cũng sẽ lên tiếng.
+
+705
+00:45:15,160 --> 00:45:19,120
+Vì vậy, burnout không phải là dấu
+hiệu cho thấy một người yếu đuối
+
+706
+00:45:19,120 --> 00:45:20,630
+hay kém kỹ năng giao tiếp.
+
+707
+00:45:20,630 --> 00:45:26,970
+Đôi khi, đó là tín hiệu cho thấy họ đã phải
+gồng mình quá lâu trong những mối quan hệ
+
+708
+00:45:26,970 --> 00:45:30,645
+mà ở đó, họ luôn cảm thấy mình
+phải cố gắng để được chấp nhận.
+
+709
+00:45:30,645 --> 00:45:37,050
+Có một điều chúng ta thường dễ hiểu lầm:
+Cứ phải là những mối quan hệ có cãi vã,
+
+710
+00:45:37,050 --> 00:45:39,685
+xung đột hay tổn thương
+trực tiếp thì mới gây hại.
+
+711
+00:45:39,685 --> 00:45:44,020
+Nhưng trên thực tế, không ít trường
+hợp burnout nghiêm trọng lại bắt nguồn
+
+712
+00:45:44,020 --> 00:45:47,750
+từ những mối quan hệ tưởng
+như “không có gì để phàn nàn”.
+
+713
+00:45:47,750 --> 00:45:48,850
+Không ai xúc phạm bạn.
+
+714
+00:45:49,450 --> 00:45:50,960
+Không ai đối xử tệ với bạn.
+
+715
+00:45:51,500 --> 00:45:56,160
+Mọi thứ vẫn lịch sự, ổn thỏa,
+thậm chí còn có vẻ rất tử tế.
+
+716
+00:45:56,650 --> 00:45:59,260
+Thế nhưng, bạn vẫn cảm thấy mệt mỏi.
+
+717
+00:45:59,260 --> 00:46:04,030
+Và điều khó khăn nhất là bạn không tìm
+được một lý do đủ rõ ràng để rút lui.
+
+718
+00:46:04,030 --> 00:46:06,410
+Những mối quan hệ như vậy rất khó gọi tên.
+
+719
+00:46:06,410 --> 00:46:08,280
+Chúng nằm trong một vùng xám,
+
+720
+00:46:08,280 --> 00:46:12,240
+nơi bạn cứ phải tự thuyết phục mình rằng:
+“Chắc là do mình nhạy cảm quá thôi.”
+
+721
+00:46:12,240 --> 00:46:16,320
+Chính sự mơ hồ ấy lại khiến căng
+thẳng trở nên nguy hiểm hơn.
+
+722
+00:46:16,320 --> 00:46:19,460
+Bởi khi không thể xác định điều
+gì đang khiến mình mệt mỏi,
+
+723
+00:46:19,460 --> 00:46:23,660
+chúng ta rất dễ quay sang nghi ngờ
+và trách móc chính bản thân mình.
+
+724
+00:46:23,660 --> 00:46:25,770
+Xét từ góc độ sinh học tiến hóa,
+
+725
+00:46:25,770 --> 00:46:29,340
+não bộ con người rất nhạy cảm
+với những dấu hiệu bị loại trừ,
+
+726
+00:46:29,340 --> 00:46:31,800
+bỏ quên hoặc không được ưu tiên.
+
+727
+00:46:31,800 --> 00:46:35,920
+Ngay cả những tín hiệu nhỏ cũng có
+thể kích hoạt phản ứng căng thẳng.
+
+728
+00:46:35,920 --> 00:46:41,380
+Để giữ cho mối quan hệ hài hòa, chúng
+ta đôi khi phải che giấu cảm xúc thật.
+
+729
+00:46:41,380 --> 00:46:43,520
+Trong nghiên cứu, hành vi này được gọi
+
+730
+00:46:43,520 --> 00:46:49,180
+là surface acting tức là cố thể hiện cảm
+xúc khác với những gì mình thực sự cảm nhận.
+
+731
+00:46:49,180 --> 00:46:51,740
+Chẳng hạn, dù buồn bực hay tổn thương,
+
+732
+00:46:51,740 --> 00:46:56,440
+chúng ta vẫn tỏ ra vui vẻ, nói rằng mình
+không sao để tránh khiến người khác khó chịu.
+
+733
+00:46:56,440 --> 00:47:00,420
+Việc duy trì trạng thái này trong thời
+gian dài có liên quan đến kiệt quệ cảm xúc
+
+734
+00:47:00,420 --> 00:47:02,760
+và cảm giác xa cách với chính bản thân.
+
+735
+00:47:02,760 --> 00:47:08,700
+Một bạn trẻ từng chia sẻ: “Em sợ mình
+tiêu cực quá thì mọi người sẽ xa em.
+
+736
+00:47:08,700 --> 00:47:11,415
+Nên thôi, có chuyện gì
+cũng để trong lòng.”
+
+737
+00:47:11,415 --> 00:47:15,960
+Sự kiệt sức ấy còn có thể làm suy
+giảm niềm tin vào các mối quan hệ.
+
+738
+00:47:15,960 --> 00:47:18,195
+Khi liên tục không nhận được sự nâng đỡ,
+
+739
+00:47:18,195 --> 00:47:23,460
+chúng ta có xu hướng thu mình,
+ít giao tiếp và ít tìm kiếm sự hỗ trợ hơn.
+
+740
+00:47:23,460 --> 00:47:28,055
+Hiện tượng này được gọi là social
+withdrawal, hay rút lui xã hội.
+
+741
+00:47:28,055 --> 00:47:32,235
+Dần dần, việc kết nối với người khác
+không còn đem lại cảm giác hồi phục
+
+742
+00:47:32,235 --> 00:47:35,415
+mà thậm chí trở thành một nguồn mệt mỏi.
+
+743
+00:47:35,415 --> 00:47:40,835
+Vì vậy, burnout do suy giảm chất lượng các
+mối quan hệ không chỉ là vấn đề cá nhân.
+
+744
+00:47:40,835 --> 00:47:45,520
+Nó còn phản ánh một môi trường xã hội
+nơi tốc độ kết nối ngày càng nhanh,
+
+745
+00:47:45,520 --> 00:47:48,897
+nhưng chiều sâu của những kết
+nối ấy lại không theo kịp.
+
+746
+00:47:48,897 --> 00:47:52,670
+Một mối quan hệ tốt
+không cần phải hoàn hảo,
+
+747
+00:47:52,670 --> 00:47:58,855
+nhưng nó cho phép con người được thở,
+được im lặng và được là mình mà không phải diễn.
+
+748
+00:47:58,855 --> 00:48:04,720
+Khi các mối quan hệ mất đi khả năng ấy,
+burnout không còn là điều khó hiểu.
+
+749
+00:48:04,720 --> 00:48:10,460
+Có lẽ, để hồi phục, người trẻ không cần thêm
+động lực hay kỹ năng tối ưu hóa bản thân.
+
+750
+00:48:10,460 --> 00:48:13,470
+Thứ cần được xem xét lại
+trước tiên là các mối quan hệ.
+
+751
+00:48:13,820 --> 00:48:18,630
+Và khi những mối quan hệ không còn là
+điểm tựa để ta tìm thấy sự bình yên,
+
+752
+00:48:18,630 --> 00:48:23,530
+cảm giác chông chênh ấy càng trở nên
+rõ nét giữa một thế giới đầy biến động.
+
+753
+00:48:24,010 --> 00:48:29,740
+Hãy cùng bước vào Chương 9:
+Nguy cơ burnout mới – Thời đại bất định.
+
+754
+00:48:30,120 --> 00:48:34,850
+Burnout không chỉ sinh ra từ công việc
+quá tải hay những mục tiêu quá sức.
+
+755
+00:48:35,270 --> 00:48:38,900
+Trong thời đại này, còn có một
+nguồn kiệt sức âm thầm hơn,
+
+756
+00:48:38,900 --> 00:48:41,270
+phổ biến hơn và khó gọi tên hơn:
+
+757
+00:48:41,270 --> 00:48:46,010
+cảm giác phải sống trong một thế
+giới có quá nhiều sự bất định.
+
+758
+00:48:46,010 --> 00:48:49,350
+Nhiều người trẻ không nhớ rõ
+mình bắt đầu mệt từ lúc nào.
+
+759
+00:48:49,350 --> 00:48:54,115
+Không có một sự kiện lớn,
+không có cú sụp đổ rõ ràng.
+
+760
+00:48:54,115 --> 00:48:59,735
+Chỉ là sau một thời gian dài, họ nhận ra
+mình không còn đủ năng lượng để hào hứng,
+
+761
+00:48:59,735 --> 00:49:03,872
+để kỳ vọng, hay thậm chí
+để thất vọng cho trọn vẹn.
+
+762
+00:49:03,872 --> 00:49:06,190
+Mọi thứ trở nên lưng chừng.
+
+763
+00:49:06,190 --> 00:49:10,330
+Làm thì vẫn làm, nhưng không
+còn cảm giác mình đang đi đâu.
+
+764
+00:49:10,330 --> 00:49:14,170
+Burnout trong bối cảnh này không
+đến từ việc “làm quá nhiều”,
+
+765
+00:49:14,170 --> 00:49:18,925
+mà đến từ việc phải duy trì một
+trạng thái căng thẳng nền quá lâu.
+
+766
+00:49:18,925 --> 00:49:22,715
+Bộ não con người có thể
+chịu đựng được áp lực cao,
+
+767
+00:49:22,715 --> 00:49:25,855
+miễn là chúng ta biết áp
+lực ấy sẽ kéo dài bao lâu
+
+768
+00:49:25,855 --> 00:49:30,155
+hoặc ít nhất có thể dự đoán được
+điều gì sẽ xảy ra tiếp theo.
+
+769
+00:49:30,155 --> 00:49:33,380
+Nhưng khi tương lai
+liên tục trở nên mờ mịt,
+
+770
+00:49:33,380 --> 00:49:38,535
+hệ thần kinh buộc phải duy trì trạng
+thái cảnh giác trong thời gian dài.
+
+771
+00:49:38,535 --> 00:49:42,745
+Mà việc luôn phải cảnh giác như vậy
+lại tiêu tốn rất nhiều năng lượng.
+
+772
+00:49:42,745 --> 00:49:46,370
+Để lý giải rõ hơn cơ chế dẫn
+đến burnout trong hoàn cảnh này,
+
+773
+00:49:46,370 --> 00:49:49,470
+chúng ta có thể nhìn vào mô hình
+Nhu cầu - Tài nguyên công việc,
+
+774
+00:49:49,470 --> 00:49:54,105
+hay Job Demands Resources Model,
+thường được viết tắt là JD-R.
+
+775
+00:49:54,105 --> 00:49:58,585
+Mô hình này cho rằng burnout có thể
+xuất hiện khi những yêu cầu đặt lên
+
+776
+00:49:58,585 --> 00:50:03,565
+một cá nhân liên tục mất cân bằng với nguồn
+lực mà họ có để đáp ứng những yêu cầu đó.
+
+777
+00:50:03,565 --> 00:50:08,705
+Và khi tình trạng mất cân bằng kéo dài,
+con người sẽ ngày càng khó phục hồi.
+
+778
+00:50:08,705 --> 00:50:14,485
+Trước đây, khi nói đến “yêu cầu công việc”
+thường được hiểu là khối lượng công việc lớn,
+
+779
+00:50:14,485 --> 00:50:18,450
+thời gian làm việc kéo dài
+và áp lực hiệu suất cao.
+
+780
+00:50:18,450 --> 00:50:25,055
+Nhưng hiện nay, yêu cầu còn nằm ở tính bất
+định, sự mơ hồ và cảm giác thiếu kiểm soát.
+
+781
+00:50:25,055 --> 00:50:27,175
+Người ta không chỉ phải làm nhiều,
+
+782
+00:50:27,175 --> 00:50:30,875
+mà còn phải làm trong môi trường
+có luật chơi liên tục thay đổi,
+
+783
+00:50:30,875 --> 00:50:34,915
+tiêu chí đánh giá không ổn
+định và tương lai khó dự đoán.
+
+784
+00:50:34,915 --> 00:50:36,730
+Ngược lại, “tài nguyên”
+
+785
+00:50:36,730 --> 00:50:41,630
+– những yếu tố giúp con người chịu đựng
+và phục hồi – không tăng tương ứng.
+
+786
+00:50:41,630 --> 00:50:44,350
+Tài nguyên không chỉ là
+lương thưởng hay phúc lợi,
+
+787
+00:50:44,350 --> 00:50:49,395
+mà còn bao gồm cảm giác an toàn,
+quyền tự chủ, sự nâng đỡ xã hội,
+
+788
+00:50:49,395 --> 00:50:54,290
+khả năng dự đoán tương lai và niềm
+tin rằng nỗ lực của mình có ý nghĩa.
+
+789
+00:50:54,290 --> 00:50:55,830
+Khi yêu cầu tăng lên,
+
+790
+00:50:55,830 --> 00:50:59,450
+nhưng tài nguyên vẫn dậm chân
+tại chỗ, thậm chí suy giảm,
+
+791
+00:50:59,450 --> 00:51:03,900
+kiệt quệ cảm xúc gần như trở
+thành hệ quả không thể tránh khỏi.
+
+792
+00:51:03,900 --> 00:51:07,340
+Một yếu tố khác khiến burnout
+trong thời đại này lan rộng
+
+793
+00:51:07,340 --> 00:51:10,340
+là sự cá nhân hóa trách
+nhiệm đến mức cực đoan.
+
+794
+00:51:10,340 --> 00:51:16,045
+Người trẻ được dạy rằng nếu họ mệt,
+có thể là do chưa quản lý thời gian tốt.
+
+795
+00:51:16,045 --> 00:51:20,180
+Nếu họ chán nản, có thể là
+do tư tưởng chưa đủ tích cực.
+
+796
+00:51:20,180 --> 00:51:26,250
+Nếu họ kiệt sức, có thể là do chưa biết cân
+bằng giữa công việc, học tập và cuộc sống.
+
+797
+00:51:26,250 --> 00:51:30,190
+Những lời khuyên này không sai,
+nhưng chúng bỏ qua bối cảnh.
+
+798
+00:51:30,190 --> 00:51:35,230
+Khi mọi áp lực đều được quy về cá nhân,
+hệ thống được giải phóng khỏi trách nhiệm.
+
+799
+00:51:35,230 --> 00:51:38,510
+Những bất ổn về thu nhập,
+cơ hội nghề nghiệp,
+
+800
+00:51:38,510 --> 00:51:43,690
+chi phí sinh hoạt hay điều kiện lao động
+được “dịch” thành bài toán kỹ năng cá nhân.
+
+801
+00:51:43,690 --> 00:51:49,850
+Lý thuyết COR hay còn gọi là thuyết bảo tồn
+nguồn lực cho thấy đây là điều kiện lý tưởng
+
+802
+00:51:49,850 --> 00:51:52,395
+để hình thành vòng xoáy
+mất mát tài nguyên.
+
+803
+00:51:52,395 --> 00:51:55,055
+Cá nhân liên tục tiêu hao
+năng lượng để thích nghi,
+
+804
+00:51:55,055 --> 00:51:57,513
+nhưng không nhận lại
+sự bảo đảm tương xứng.
+
+805
+00:51:57,513 --> 00:52:01,330
+Khi thất bại, họ không chỉ
+mất tài nguyên bên ngoài,
+
+806
+00:52:01,330 --> 00:52:05,443
+mà còn mất thêm tài nguyên nội
+tại là lòng tin vào bản thân.
+
+807
+00:52:05,443 --> 00:52:11,220
+Ở Việt Nam, điều này đặc biệt
+rõ ở người trẻ sống xa gia đình,
+
+808
+00:52:11,220 --> 00:52:13,030
+thiếu mạng lưới nâng đỡ xã hội.
+
+809
+00:52:13,030 --> 00:52:17,342
+Mỗi cú trượt nhỏ cũng đủ khiến hệ
+thần kinh rơi vào trạng thái phòng vệ.
+
+810
+00:52:17,342 --> 00:52:21,180
+Đến đây, chúng ta có thể thấy
+burnout trong thời đại bất định
+
+811
+00:52:21,180 --> 00:52:24,220
+không còn đơn thuần là câu
+chuyện về công việc nữa.
+
+812
+00:52:24,220 --> 00:52:29,460
+Sâu xa hơn, đó là câu chuyện về một
+người phải một mình gánh quá nhiều thứ,
+
+813
+00:52:29,460 --> 00:52:35,253
+trong khi vốn dĩ không phải tất cả những
+gánh nặng ấy đều nên đặt lên vai một cá nhân.
+
+814
+00:52:35,253 --> 00:52:40,345
+Các mô hình và lý thuyết hiện đại đều cho
+thấy burnout có thể hình thành từ sự mất
+
+815
+00:52:40,345 --> 00:52:46,540
+cân bằng kéo dài giữa áp lực của hệ thống
+và nguồn lực mà mỗi người có trong tay.
+
+816
+00:52:46,540 --> 00:52:50,960
+Một khi sự mất cân bằng ấy đã ăn
+sâu vào cách hệ thống vận hành,
+
+817
+00:52:50,960 --> 00:52:56,230
+thì không một cá nhân nào có thể tự giải
+quyết tất cả chỉ bằng ý chí của riêng mình.
+
+818
+00:52:56,230 --> 00:52:59,820
+Điều đáng nói là nhiều người
+thường chỉ nhận ra mình đã kiệt sức
+
+819
+00:52:59,820 --> 00:53:02,190
+khi mọi chuyện trở nên nghiêm trọng.
+
+820
+00:53:02,190 --> 00:53:07,390
+Bởi họ đã quen với việc xem mệt mỏi là
+trạng thái mặc định của tuổi trưởng thành.
+
+821
+00:53:07,390 --> 00:53:10,350
+Khi xung quanh ai cũng than mệt,
+
+822
+00:53:10,350 --> 00:53:14,150
+việc bản thân mệt mỏi dường như
+cũng chẳng còn gì bất thường.
+
+823
+00:53:14,150 --> 00:53:17,570
+Nó dần trở thành một chuyện
+mà ai cũng phải chấp nhận.
+
+824
+00:53:17,570 --> 00:53:20,930
+Nhưng trước hết, cần phải
+nhìn nhận rõ một điều:
+
+825
+00:53:20,930 --> 00:53:26,530
+Không thể giải quyết burnout bằng những
+biện pháp tạm bợ và một thái độ chủ quan.
+
+826
+00:53:26,530 --> 00:53:32,325
+Vậy khi những áp lực ấy vẫn còn,
+chúng ta có thể bắt đầu hồi phục từ đâu?
+
+827
+00:53:32,325 --> 00:53:35,360
+Trong phần ba, “Tái sinh”,
+
+828
+00:53:35,710 --> 00:53:44,820
+hãy bắt đầu bằng việc để ý xem điều
+gì đang làm bạn mệt thêm mỗi ngày.
+
+829
+00:53:44,820 --> 00:53:51,240
+Có khi đó là những tin tức, bài đăng và
+ý kiến bạn gặp mỗi lần mở điện thoại.
+
+830
+00:53:51,750 --> 00:53:54,580
+Làm sao để tiếp nhận
+thông tin mà đỡ hao sức?
+
+831
+00:53:54,580 --> 00:53:59,400
+Hãy cùng tìm hiểu trong chương mười,
+“Trở thành người bản địa số thông thái”.
+
+832
+00:53:59,400 --> 00:54:03,685
+Bạn mở điện thoại để nghỉ một lát.
+
+833
+00:54:03,685 --> 00:54:05,940
+Một bài viết khoe thành công.
+
+834
+00:54:05,940 --> 00:54:08,200
+Một video truyền cảm hứng.
+
+835
+00:54:08,200 --> 00:54:11,960
+Đến lúc đặt máy xuống,
+bạn lại thấy mình tụt hậu.
+
+836
+00:54:11,960 --> 00:54:14,525
+Thông tin đi vào tâm trí cùng cảm xúc.
+
+837
+00:54:14,525 --> 00:54:16,240
+Hình ảnh và giọng điệu có thể
+
+838
+00:54:16,240 --> 00:54:20,480
+khiến ta lo lắng trước khi kịp
+xem điều vừa nghe có đúng không.
+
+839
+00:54:20,480 --> 00:54:25,740
+Dù biết mạng xã hội chỉ phản ánh một phần đời
+sống, ta vẫn dễ so sánh mình với người khác.
+
+840
+00:54:25,740 --> 00:54:29,450
+Càng mệt, ta càng dễ bị
+tác động rồi lại mệt thêm.
+
+841
+00:54:29,450 --> 00:54:34,940
+Trong trạng thái ấy, ta còn đủ sức xem xét
+từng điều mình vừa nghe, vừa đọc không?
+
+842
+00:54:34,940 --> 00:54:37,025
+Kiểm chứng tin tức vẫn cần thiết.
+
+843
+00:54:37,025 --> 00:54:40,825
+Nhưng khi đã cạn sức, đòi mình
+tiếp tục phân tích mọi lập luận
+
+844
+00:54:40,825 --> 00:54:45,585
+hay phản bác mọi ý kiến cũng là
+đặt thêm một gánh nặng lên tâm trí.
+
+845
+00:54:45,585 --> 00:54:50,390
+Hãy hình dung thông tin như một
+dòng nước xiết. Bạn đang mệt.
+
+846
+00:54:50,390 --> 00:54:53,540
+Việc cần làm lúc này là
+giữ mình khỏi bị cuốn đi.
+
+847
+00:54:53,540 --> 00:54:56,210
+Khi một nội dung khơi lên cảm xúc mạnh,
+
+848
+00:54:56,210 --> 00:55:00,790
+hãy dừng lại, thở một nhịp và tự nhủ:
+“Mình không cần xử lý chuyện này lúc này.”
+
+849
+00:55:00,790 --> 00:55:03,880
+Ta có thể tự bảo vệ bằng ba việc nhỏ.
+
+850
+00:55:03,880 --> 00:55:06,870
+Trước hết, hãy gọi tên cảm xúc.
+
+851
+00:55:06,870 --> 00:55:11,510
+Một video bảo rằng nếu ở tuổi hai mươi
+lăm mà vẫn làm việc theo cách này,
+
+852
+00:55:11,860 --> 00:55:15,450
+bạn đang tụt lại. Chưa kịp
+kiểm chứng, bạn đã thấy lo.
+
+853
+00:55:16,000 --> 00:55:21,500
+Hãy nhận ra nỗi lo ấy vừa bị khơi lên
+và cho mình một nhịp trước khi phản ứng.
+
+854
+00:55:21,500 --> 00:55:25,690
+Tiếp theo, hãy nhìn câu
+chuyện trong đúng bối cảnh.
+
+855
+00:55:25,690 --> 00:55:27,760
+Người vừa đi làm, vừa học,
+
+856
+00:55:28,190 --> 00:55:32,340
+vừa kinh doanh trên mạng chỉ đang
+cho bạn thấy một lát cắt đời họ.
+
+857
+00:55:32,340 --> 00:55:36,840
+Ta có thể học điều phù hợp
+và vẫn đi theo nhịp của mình.
+
+858
+00:55:37,240 --> 00:55:42,610
+Cuối cùng, nếu càng theo dõi một cuộc tranh
+cãi càng bực mà vẫn kéo xuống vì sợ bỏ lỡ,
+
+859
+00:55:42,610 --> 00:55:45,330
+hãy thử đặt điện thoại sang một bên.
+
+860
+00:55:45,330 --> 00:55:47,230
+Bạn có thể quay lại khi có sức.
+
+861
+00:55:47,230 --> 00:55:50,510
+Ba lớp phòng vệ cũng có
+ích khi ta đã tắt màn hình.
+
+862
+00:55:50,510 --> 00:55:56,480
+Ở bàn ăn, người thân hỏi lương tháng rồi
+nhắc đến một người bằng tuổi đã ổn định.
+
+863
+00:55:56,480 --> 00:55:59,540
+Những câu hỏi ấy có thể
+xuất phát từ sự quan tâm.
+
+864
+00:55:59,540 --> 00:56:03,520
+Ta có thể lắng nghe mà vẫn chọn
+nhịp sống phù hợp với mình.
+
+865
+00:56:03,520 --> 00:56:05,120
+Có lúc ta quay lưng vì thờ ơ.
+
+866
+00:56:05,920 --> 00:56:08,910
+Có lúc ta tạm dừng vì
+nhận ra mình đã cạn sức.
+
+867
+00:56:09,320 --> 00:56:13,510
+Nhìn bề ngoài hai việc có vẻ
+giống nhau, nhưng lý do khác hẳn.
+
+868
+00:56:13,510 --> 00:56:20,045
+Để biết mình đang ở đâu, hãy đổi câu hỏi
+“Mình có đang bỏ lỡ gì không?” thành “Lúc này,
+
+869
+00:56:20,045 --> 00:56:22,565
+mình có đủ năng lượng để
+tiếp nhận điều này không?”
+
+870
+00:56:22,565 --> 00:56:25,680
+Biết lúc nào nên dừng giúp ta bớt quá tải.
+
+871
+00:56:25,680 --> 00:56:30,650
+Còn khi cần được nâng đỡ,
+ta có thể tìm đến ai?
+
+872
+00:56:30,650 --> 00:56:36,725
+Bạn có thể thấy nhẹ lòng khi được
+lắng nghe, được hiểu và được quan tâm.
+
+873
+00:56:36,725 --> 00:56:43,340
+Chúng ta sẽ bắt đầu từ đó ở chương mười một,
+“Xây dựng những mối quan hệ chất lượng”.
+
+874
+00:56:43,700 --> 00:56:47,315
+Bạn vừa kể với một người rằng
+hôm nay mình thật sự mệt.
+
+875
+00:56:47,315 --> 00:56:52,280
+Người ấy nghe bạn nói hết, cố hiểu
+vì sao chuyện ấy khiến bạn buồn,
+
+876
+00:56:52,280 --> 00:56:55,480
+rồi đưa bạn một cốc nước và ngồi lại.
+
+877
+00:56:55,480 --> 00:56:58,400
+Sự thấu hiểu, sự xác nhận cảm xúc
+
+878
+00:56:58,400 --> 00:57:03,360
+và sự quan tâm có khi hiện diện
+trong đúng những việc nhỏ như thế.
+
+879
+00:57:03,360 --> 00:57:07,540
+Đôi khi người bên cạnh có ý tốt,
+nhưng vẫn để bạn thấy cô đơn.
+
+880
+00:57:07,540 --> 00:57:11,780
+Điều quan trọng là bạn có thực sự
+cảm thấy mình được đáp lại hay không.
+
+881
+00:57:11,780 --> 00:57:17,460
+Để nuôi dưỡng sự kết nối ấy, ta cần biết
+hiện diện, đặt ranh giới và dám mở lòng.
+
+882
+00:57:17,460 --> 00:57:20,610
+Hãy bắt đầu từ cách ta
+dành sự chú ý cho nhau.
+
+883
+00:57:20,610 --> 00:57:23,850
+Trong quán cà phê,
+hai người ngồi đối diện.
+
+884
+00:57:24,360 --> 00:57:28,460
+Một người cúi vào trận game,
+một người mải chỉnh ảnh ly nước.
+
+885
+00:57:28,460 --> 00:57:32,190
+Đó là phubbing, thói quen phớt
+lờ người trước mặt vì điện thoại.
+
+886
+00:57:32,190 --> 00:57:38,170
+Hãy tưởng tượng bạn vừa đi làm về và
+muốn kể cho ai đó nghe chuyện của mình.
+
+887
+00:57:38,560 --> 00:57:40,355
+Nếu họ vừa nghe vừa lướt màn hình,
+
+888
+00:57:40,355 --> 00:57:44,400
+bạn còn phải cố giành sự chú ý
+đúng lúc đang cần được nâng đỡ.
+
+889
+00:57:45,000 --> 00:57:47,140
+Cuộc trò chuyện dễ khiến bạn mệt thêm.
+
+890
+00:57:47,140 --> 00:57:51,390
+Thông báo giống đồ ăn
+nhanh, hấp dẫn tức thì.
+
+891
+00:57:51,840 --> 00:57:56,270
+Lắng nghe nhau giống một bữa cơm
+nhà, cần thời gian và sự chú ý.
+
+892
+00:57:56,750 --> 00:57:59,045
+Hãy thử để điện thoại ngoài bàn ăn.
+
+893
+00:57:59,045 --> 00:58:03,645
+Khi về nhà, dành mười lăm phút đầu
+không chạm màn hình để hỏi han.
+
+894
+00:58:03,645 --> 00:58:07,545
+Khi người thân đang kể chuyện,
+đặt điện thoại xuống,
+
+895
+00:58:07,545 --> 00:58:11,745
+quay về phía họ và thật
+sự nghe câu trả lời.
+
+896
+00:58:11,745 --> 00:58:16,065
+Khi thấy bạn thật sự lắng nghe,
+người đối diện có thể bớt dè chừng.
+
+897
+00:58:16,065 --> 00:58:21,725
+Họ dễ kể tiếp điều còn vướng trong lòng
+và cũng có thể đáp lại bằng sự chú ý ấy.
+
+898
+00:58:21,725 --> 00:58:24,865
+Còn bạn, khi theo trọn câu chuyện của họ,
+
+899
+00:58:24,865 --> 00:58:28,725
+cũng có một lúc để những lo
+toan của mình lắng xuống.
+
+900
+00:58:28,725 --> 00:58:31,385
+Sự hồi phục đi theo cả hai chiều.
+
+901
+00:58:31,385 --> 00:58:35,705
+Còn nếu chính bạn đang cạn sức,
+bạn sẽ hiện diện bằng cách nào?
+
+902
+00:58:35,705 --> 00:58:39,920
+Mười một giờ đêm,
+một người bạn gọi để tâm sự.
+
+903
+00:58:39,920 --> 00:58:42,600
+Bạn muốn nghe, nhưng đã cạn sức.
+
+904
+00:58:42,600 --> 00:58:48,183
+Nếu thường xuyên ôm thêm nỗi lo của người
+khác, ta có thể mệt mỏi vì lòng trắc ẩn.
+
+905
+00:58:48,183 --> 00:58:51,750
+Căng thẳng dễ lan từ
+người này sang người kia,
+
+906
+00:58:52,270 --> 00:58:55,990
+đến mức nỗi buồn của họ trở
+thành nỗi tuyệt vọng của mình.
+
+907
+00:58:55,990 --> 00:58:58,170
+Ranh giới giống màng tế bào.
+
+908
+00:58:58,170 --> 00:59:01,870
+Nó chọn lọc điều đi vào
+để bảo vệ bên trong.
+
+909
+00:59:02,440 --> 00:59:06,505
+Trong trị liệu gia đình, Murray
+Bowen gọi khả năng giữ được sự tự chủ
+
+910
+00:59:06,505 --> 00:59:09,520
+trước cảm xúc của người
+khác là “biệt hóa cái tôi”.
+
+911
+00:59:09,520 --> 00:59:13,790
+Bạn có thể nói: “Mình rất muốn nghe,
+nhưng hôm nay mình mệt quá.
+
+912
+00:59:14,420 --> 00:59:15,952
+Mai mình gọi lại nhé.”
+
+913
+00:59:15,952 --> 00:59:18,020
+Rồi hãy giữ lời hẹn.
+
+914
+00:59:18,770 --> 00:59:22,930
+Khi có thêm sức, bạn cũng có thể
+lắng nghe người ấy trọn vẹn hơn.
+
+915
+00:59:22,930 --> 00:59:28,080
+Hẹn lại với một người bạn đôi khi dễ
+hơn nói với bố mẹ rằng mình cần nghỉ.
+
+916
+00:59:28,560 --> 00:59:30,450
+Hãy bắt đầu bằng lời bố mẹ dễ hiểu.
+
+917
+00:59:30,920 --> 00:59:32,610
+Thay vì nói mình đang burnout,
+
+918
+00:59:32,990 --> 00:59:36,200
+bạn có thể nói:
+“Dạo này con ngủ không sâu,
+
+919
+00:59:36,600 --> 00:59:38,670
+hay nhức đầu và dễ cáu.”
+
+920
+00:59:38,670 --> 00:59:42,213
+Tiếp theo, nói cụ thể mình cần gì.
+
+921
+00:59:42,213 --> 00:59:48,307
+Một khoảng nghỉ có thời hạn rõ ràng dễ
+thành thỏa thuận hơn một câu “con mệt”.
+
+922
+00:59:48,307 --> 00:59:53,580
+Cuối cùng, chọn lúc mọi người bình
+tĩnh và làm đúng điều mình đã nói.
+
+923
+00:59:54,010 --> 00:59:56,220
+Chẳng hạn: “Con mới về,
+
+924
+00:59:56,220 --> 01:00:00,490
+cho con xin ba mươi phút nghỉ ngơi
+trong phòng rồi con sẽ ra ăn cơm.”
+
+925
+01:00:01,180 --> 01:00:05,540
+Khi nếp ấy lặp lại đều đặn,
+cả nhà có thời gian để quen.
+
+926
+01:00:05,540 --> 01:00:11,080
+Khoảng nghỉ ấy cũng là lúc bạn có
+thể để ý xem cơ thể đang cần gì.
+
+927
+01:00:11,550 --> 01:00:13,660
+Rồi nhìn lại cả không gian sống.
+
+928
+01:00:14,020 --> 01:00:19,820
+Sau khi thanh lọc tâm trí và vỗ về các
+mối quan hệ, hãy cùng bước vào Chương 12:
+
+929
+01:00:19,820 --> 01:00:24,170
+Tiến lên bền bỉ để chăm sóc lại
+nền tảng gốc rễ của chính mình.
+
+930
+01:00:24,540 --> 01:00:30,165
+Một cái cây không thể xanh tươi nếu
+bộ rễ cắm sâu trong vùng đất khô cằn.
+
+931
+01:00:30,165 --> 01:00:37,485
+Ở tầng sâu nhất, kiệt sức không chỉ là
+khủng hoảng tâm lý mà là sự sụp đổ sinh học.
+
+932
+01:00:37,485 --> 01:00:42,525
+Bạn không thể ép mình tích cực khi não
+bộ ngập trong hormone căng thẳng cortisol
+
+933
+01:00:42,525 --> 01:00:45,620
+hay dạ dày co thắt vì thiếu dưỡng chất.
+
+934
+01:00:45,620 --> 01:00:47,420
+Sau khi dọn dẹp tâm trí,
+
+935
+01:00:47,420 --> 01:00:52,580
+đã đến lúc đại tu nền tảng nguyên thủy
+nhất là cơ thể vật lý và không gian sống,
+
+936
+01:00:52,580 --> 01:00:56,020
+để năng lượng được tái tạo
+nhanh hơn tốc độ tiêu hao.
+
+937
+01:00:56,020 --> 01:01:00,283
+Hãy bắt đầu từ giấc ngủ,
+thứ thường bị hy sinh cho sự bận rộn.
+
+938
+01:01:00,283 --> 01:01:06,562
+Khi bạn thức, não liên tục tích tụ rác
+thải chuyển hóa như protein beta amyloid
+
+939
+01:01:06,562 --> 01:01:13,540
+- những mảnh vụn protein dư thừa được tạo ra
+tự nhiên trong quá trình tế bào não hoạt động
+
+940
+01:01:13,540 --> 01:01:18,582
+và tiêu thụ năng lượng lúc bạn thức,
+gây sương mù não và kiệt quệ cảm xúc.
+
+941
+01:01:18,582 --> 01:01:24,000
+Não có đội quân dọn dẹp riêng
+mang tên Hệ thống Glymphatic,
+
+942
+01:01:24,000 --> 01:01:26,745
+nhưng nó chỉ hoạt động khi bạn ngủ sâu.
+
+943
+01:01:26,745 --> 01:01:34,165
+Lúc đó, các tế bào não co lại khoảng 60%
+để dịch não tủy tràn vào rửa trôi độc tố.
+
+944
+01:01:34,165 --> 01:01:38,065
+Cắt bớt giấc ngủ nghĩa là bắt
+não sống chung với rác thải.
+
+945
+01:01:38,065 --> 01:01:41,540
+Thay vì ép mình ngủ,
+hãy tắt thiết bị ánh sáng xanh,
+
+946
+01:01:41,540 --> 01:01:47,620
+hạ nhiệt độ phòng xuống mức mát mẻ và đắp
+một chiếc chăn mỏng để vỗ về hệ thần kinh.
+
+947
+01:01:47,620 --> 01:01:52,720
+Tiếp theo là vận động, không phải để
+đẹp mà để hoàn tất chu trình căng thẳng.
+
+948
+01:01:52,720 --> 01:01:58,380
+Tác giả Emily Nagoski từng ví von rằng
+con linh dương sau khi thoát khỏi sư tử
+
+949
+01:01:58,380 --> 01:02:06,035
+sẽ run rẩy dữ dội và thở hổn hển để xả hết
+adrenaline thừa (hormone phản ứng tức thì
+
+950
+01:02:06,035 --> 01:02:09,870
+của cơ thể khi gặp nguy hiểm
+hoặc căng thẳng tột độ),
+
+951
+01:02:09,870 --> 01:02:15,280
+hành động run rẩy và thở hổn hển sẽ báo
+hiệu cho hệ thần kinh rằng nguy hiểm đã qua.
+
+952
+01:02:15,280 --> 01:02:20,950
+Con người hiện đại đối mặt với những con
+sư tử là hạn chót công việc và hóa đơn,
+
+953
+01:02:20,950 --> 01:02:24,600
+nhưng lại ngồi im một chỗ khiến
+căng thẳng mắc kẹt trong cơ bắp.
+
+954
+01:02:24,600 --> 01:02:29,585
+Bất cứ hoạt động nào khiến tim đập
+nhanh và thở sâu như đi bộ nhanh,
+
+955
+01:02:29,585 --> 01:02:35,435
+nhảy dây hay nhảy theo nhạc trong phòng
+đều để báo hiệu sự kết thúc của cuộc chiến.
+
+956
+01:02:35,435 --> 01:02:41,085
+Song song đó, hãy ăn chánh niệm
+và rời xa điện thoại khi dùng bữa,
+
+957
+01:02:41,085 --> 01:02:44,945
+bởi 95% serotonin, loại hormone hạnh phúc,
+
+958
+01:02:44,945 --> 01:02:49,190
+được sản xuất ở đường
+ruột chứ không phải ở não.
+
+959
+01:02:49,190 --> 01:02:53,485
+Khi cơ thể đã được chăm sóc,
+hãy nhìn sang không gian sống.
+
+960
+01:02:53,485 --> 01:02:59,245
+Nghiên cứu tại Đại học California
+ở Los Angeles năm 2009 chỉ ra
+
+961
+01:02:59,245 --> 01:03:02,955
+rằng người sống trong môi trường
+bừa bộn có nồng độ cortisol
+
+962
+01:03:02,955 --> 01:03:06,310
+- hay còn gọi là chỉ số đo
+lường lượng hormone căng thẳng
+
+963
+01:03:06,310 --> 01:03:09,662
+- sẽ cao hơn và không giảm vào buổi tối,
+
+964
+01:03:09,662 --> 01:03:14,465
+vì sự lộn xộn thị giác liên
+tục báo hiệu sự mất kiểm soát.
+
+965
+01:03:14,465 --> 01:03:18,185
+Dọn dẹp nhà cửa lúc này chính là
+bài tập lấy lại quyền làm chủ.
+
+966
+01:03:18,185 --> 01:03:21,345
+Đồng thời, hãy áp dụng
+Thuyết phục hồi chú ý
+
+967
+01:03:21,345 --> 01:03:26,370
+bằng cách đưa thiên nhiên vào phòng như
+một chậu cây xanh hay ánh sáng cửa sổ,
+
+968
+01:03:26,370 --> 01:03:31,010
+giúp não chuyển từ tập trung căng thẳng
+sang trạng thái thư giãn nhẹ nhàng.
+
+969
+01:03:31,010 --> 01:03:37,210
+Cuối cùng, hãy học nghệ thuật Niksen của người
+Hà Lan, nghệ thuật của sự không làm gì cả.
+
+970
+01:03:37,210 --> 01:03:40,770
+Ngồi ngắm mây trời không
+phải là lười biếng,
+
+971
+01:03:40,770 --> 01:03:45,230
+mà là lúc não kích hoạt Mạng
+mặc định để phục hồi sáng tạo.
+
+972
+01:03:45,230 --> 01:03:49,610
+Giống như nhân vật Joe Gardner
+trong bộ phim hoạt hình Soul nhận ra
+
+973
+01:03:49,610 --> 01:03:54,370
+ý nghĩa sự sống nằm ở miếng bánh
+pizza ngon hay làn gió chiều thu,
+
+974
+01:03:54,370 --> 01:03:58,610
+kiệt sức tước đi khả năng cảm
+nhận những điều giản dị ấy.
+
+975
+01:03:58,610 --> 01:04:02,510
+Sống bền vững không phải là
+kỷ luật thép để tự trừng phạt,
+
+976
+01:04:02,510 --> 01:04:07,310
+mà là hành trình dịu dàng đánh thức
+lại các giác quan ngay hôm nay.
+
+977
+01:04:07,310 --> 01:04:13,210
+Khi những giác quan dần được đánh thức,
+Chương 13: Phiên bản “Tôi” rực rỡ
+
+978
+01:04:13,210 --> 01:04:19,787
+sẽ cùng bạn bước ra khỏi đống tro
+tàn với một tâm thế hoàn toàn mới.
+
+979
+01:04:19,787 --> 01:04:26,980
+Chúng ta lớn lên trong một
+thế giới tôn sùng tốc độ,
+
+980
+01:04:26,980 --> 01:04:30,090
+nơi mọi sự dừng lại đều
+bị gắn mác thất bại.
+
+981
+01:04:30,610 --> 01:04:34,350
+Niềm tin ấy biến burnout
+thành một tai nạn đáng xấu hổ
+
+982
+01:04:34,350 --> 01:04:38,170
+mà ai cũng muốn giấu nhẹm vì
+sợ giá trị bản thân sụp đổ.
+
+983
+01:04:38,570 --> 01:04:40,260
+Nhưng ở những trang gần cuối này,
+
+984
+01:04:40,650 --> 01:04:45,840
+mời bạn thở sâu và nhìn sự sụp
+đổ ấy bằng đôi mắt bao dung hơn.
+
+985
+01:04:45,840 --> 01:04:49,560
+Kiệt sức không phải lỗi hệ thống
+hay khiếm khuyết nhân cách,
+
+986
+01:04:49,560 --> 01:04:52,765
+mà là tính năng bảo vệ
+tối thượng của cơ thể.
+
+987
+01:04:52,765 --> 01:04:55,485
+Nó giống chiếc cầu chì điện trong nhà:
+
+988
+01:04:55,485 --> 01:05:00,150
+khi dòng điện quá tải có nguy cơ
+gây cháy nổ, cầu chì tự động ngắt.
+
+989
+01:05:00,150 --> 01:05:04,405
+Khoảnh khắc tắt ngấm ấy
+gây phiền toái và bóng tối,
+
+990
+01:05:04,405 --> 01:05:08,540
+nhưng chính nó cứu cả ngôi
+nhà khỏi bị thiêu rụi.
+
+991
+01:05:08,540 --> 01:05:12,840
+Nhìn lại lịch sử, bạn sẽ
+thấy mình không hề đơn độc,
+
+992
+01:05:12,840 --> 01:05:16,900
+và kiệt sức cũng chẳng phải căn bệnh
+phong trào của giới trẻ yếu đuối.
+
+993
+01:05:16,900 --> 01:05:19,160
+Từ năm 1599,
+
+994
+01:05:19,160 --> 01:05:25,780
+đại văn hào Shakespeare đã viết về sự lụi
+tàn cảm xúc như rơm bén lửa hóa tro tàn.
+
+995
+01:05:25,780 --> 01:05:27,700
+Đến thời Cách mạng Công nghiệp,
+
+996
+01:05:27,700 --> 01:05:32,140
+y học ghi nhận chứng suy nhược
+thần kinh ở công nhân nhà máy.
+
+997
+01:05:32,140 --> 01:05:36,905
+Ông bà ta từng kiệt sức trên cánh
+đồng nắng cháy vì miếng cơm manh áo.
+
+998
+01:05:36,905 --> 01:05:40,485
+Cha mẹ ta bạc tóc vì
+nỗi lo ổn định kinh tế.
+
+999
+01:05:40,485 --> 01:05:46,240
+Còn thế hệ số hôm nay mệt mỏi vì áp lực
+định danh giữa biển thông tin hỗn loạn
+
+1000
+01:05:46,240 --> 01:05:48,820
+và thông báo réo rắt suốt đêm.
+
+1001
+01:05:48,820 --> 01:05:54,102
+Hình thái áp lực đổi thay qua từng thế kỷ,
+nhưng giới hạn sinh học của con người vẫn vậy.
+
+1002
+01:05:54,102 --> 01:05:57,440
+Thừa nhận mình kiệt sức
+không phải sự thoái lui,
+
+1003
+01:05:57,440 --> 01:06:00,240
+mà là sự tiếp nối của thân phận con người,
+
+1004
+01:06:00,240 --> 01:06:05,320
+giúp ta trút bỏ mặc cảm để bao dung
+hơn với chính mình và thế hệ trước.
+
+1005
+01:06:05,320 --> 01:06:10,240
+Khi hồi phục, đừng mắc sai lầm khao
+khát quay lại làm con người trước kia.
+
+1006
+01:06:10,240 --> 01:06:16,890
+Chính phiên bản cũ đầy cả nể, cầu toàn và phớt
+lờ cơ thể đó đã dẫn đến sự sụp đổ hôm nay.
+
+1007
+01:06:17,350 --> 01:06:21,195
+Tâm lý học tích cực gọi quá trình
+này là Phát triển sau sang chấn.
+
+1008
+01:06:21,195 --> 01:06:26,420
+Biến cố như ngọn lửa thiêu rụi lối mòn
+độc hại cũ, buộc bạn tái sinh thành
+
+1009
+01:06:26,420 --> 01:06:32,090
+một phiên bản nâng cấp tĩnh tại và thấu
+suốt hơn qua ba chuyển biến rõ rệt.
+
+1010
+01:06:32,090 --> 01:06:35,590
+Đầu tiên là nhận thức sâu sắc về giới hạn.
+
+1011
+01:06:35,590 --> 01:06:40,803
+Thay vì coi giới hạn là bức tường cản
+trở để cố uống cà phê gồng mình phá bỏ,
+
+1012
+01:06:40,803 --> 01:06:44,855
+bạn nhìn nó như đường biên giới
+thiêng liêng bảo vệ sự sống.
+
+1013
+01:06:44,855 --> 01:06:49,295
+Bạn nhận ra ngay khi tim đập
+nhanh hay giấc ngủ chập chờn
+
+1014
+01:06:49,295 --> 01:06:52,810
+để dừng lại tiếp nhiên liệu
+lúc đèn báo vừa nhấp nháy,
+
+1015
+01:06:52,810 --> 01:06:55,750
+thay vì đợi xe chết máy giữa đường.
+
+1016
+01:06:55,750 --> 01:06:58,830
+Thứ hai là thiết lập ranh giới bình thản.
+
+1017
+01:06:58,830 --> 01:07:04,390
+Bạn hiểu rằng miễn cưỡng nói có với người
+khác là tàn nhẫn nói không với chính mình.
+
+1018
+01:07:04,390 --> 01:07:09,895
+Bạn từ chối những cuộc họp vô bổ và các
+mối quan hệ ký sinh mà không thấy tội lỗi,
+
+1019
+01:07:09,895 --> 01:07:12,010
+bởi chỉ khi chiếc bình của mình đầy,
+
+1020
+01:07:12,010 --> 01:07:16,070
+bạn mới có thể rót nước mời
+người khác một cách chân thành.
+
+1021
+01:07:16,070 --> 01:07:20,730
+Thứ ba là chuyển từ làm việc
+chăm chỉ sang làm thông minh.
+
+1022
+01:07:20,730 --> 01:07:25,950
+Bạn nhận ra giá trị không đo bằng số
+giờ tăng ca mà bằng tác động thực tế.
+
+1023
+01:07:25,950 --> 01:07:29,630
+Bạn không còn là người lính
+cảm tử lao vào mọi mặt trận,
+
+1024
+01:07:29,630 --> 01:07:33,330
+mà trở thành vị tướng biết
+chọn trận đánh xứng đáng,
+
+1025
+01:07:33,330 --> 01:07:36,990
+tối ưu quy trình và coi nghỉ
+ngơi là một phần của công việc.
+
+1026
+01:07:36,990 --> 01:07:41,395
+Còn nếu bạn đang lắng nghe với tâm
+thế nhẹ nhõm vì thấy mình vẫn ổn,
+
+1027
+01:07:41,395 --> 01:07:43,892
+hãy cẩn trọng với nghịch lý y học:
+
+1028
+01:07:43,892 --> 01:07:47,210
+người ít đi khám nhất thường
+là người cảm thấy khỏe nhất,
+
+1029
+01:07:47,210 --> 01:07:51,090
+và sự chủ quan dễ khiến họ
+phát hiện bệnh khi đã quá muộn.
+
+1030
+01:07:51,090 --> 01:07:54,050
+Với bạn, chương này là
+một liều vắc xin tâm lý.
+
+1031
+01:07:54,050 --> 01:07:59,850
+Đừng đợi nằm liệt giường mới tiêm vắc xin,
+đừng đợi sụp đổ mới học cách nghỉ ngơi,
+
+1032
+01:07:59,850 --> 01:08:03,500
+hay đợi mất kết nối với người
+thân mới đặt điện thoại xuống.
+
+1033
+01:08:04,240 --> 01:08:08,540
+Hãy xây dựng thói quen lành mạnh
+ngay khi nó còn là lựa chọn tự do,
+
+1034
+01:08:08,540 --> 01:08:10,610
+chứ không phải sự bắt buộc của y lệnh.
+
+1035
+01:08:10,610 --> 01:08:13,140
+Mục tiêu của bạn không chỉ là chịu đựng,
+
+1036
+01:08:13,140 --> 01:08:18,890
+mà hãy hướng tới Khả năng kháng vỡ:
+tận dụng áp lực nhỏ hằng ngày để rèn tinh thần,
+
+1037
+01:08:18,890 --> 01:08:20,250
+nhưng luôn dừng lại đúng lúc.
+
+1038
+01:08:21,200 --> 01:08:28,095
+Dù đang gắn lại mảnh vỡ như gốm
+Kintsugi hay đang tràn đầy sinh lực,
+
+1039
+01:08:28,095 --> 01:08:33,175
+cuộc đua marathon cuộc đời thuộc về người
+đủ sức về đích với nụ cười an nhiên.
+
+1040
+01:08:33,175 --> 01:08:38,000
+Hãy trân trọng vết nứt nếu đã vỡ,
+và trân trọng sự nguyên vẹn nếu đang lành lặn.
+
+1041
+01:08:38,000 --> 01:08:41,075
+Khép lại hành trình đi qua
+những vùng tối của sự kiệt quệ
+
+1042
+01:08:41,075 --> 01:08:43,790
+và tìm thấy ánh sáng của sự tái sinh,
+
+1043
+01:08:43,790 --> 01:08:49,490
+dù bạn tìm đến cuốn sách khi chưa dám gọi
+tên cảm xúc, đang mò mẫm tìm lối thoát,
+
+1044
+01:08:49,490 --> 01:08:51,710
+hay thấy sự ổn thỏa thật mong manh,
+
+1045
+01:08:51,710 --> 01:08:59,510
+việc lắng nghe đến đây và nhìn thẳng vào nỗi
+đau kiệt sức đã là bản lĩnh đáng khâm phục.
+
+1046
+01:08:59,510 --> 01:09:02,155
+Chữa lành là hành trình
+riêng của mỗi người,
+
+1047
+01:09:02,155 --> 01:09:05,485
+nhưng chọn đối mặt chính là
+bước khởi đầu quan trọng nhất.
+
+1048
+01:09:05,485 --> 01:09:10,115
+Chúc bạn luôn giữ được sự bình
+yên và ngọn lửa nội tâm bền bỉ.
+
+1049
+01:09:10,115 --> 01:09:14,660
+Bạn vừa lắng nghe phiên bản sách nói
+tinh gọn của tác phẩm Thế hệ Burnout
+
+1050
+01:09:14,660 --> 01:09:18,390
+– Vì sao chúng ta kiệt sức?
+của tác giả Hà Tư Viễn.
+
+1051
+01:09:18,390 --> 01:09:22,035
+Cảm ơn bạn đã dành thời gian lắng
+nghe và đồng hành cùng cuốn sách.
+
+1052
+01:09:22,035 --> 01:09:25,790
+Hẹn gặp lại bạn trong
+những cuốn sách tiếp theo!
